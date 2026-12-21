@@ -1,0 +1,241 @@
+[
+  {
+    "$set": {
+      "delivery.scheduled": {
+        "$let": {
+          "vars": {
+            "a": {
+              "$split": [
+                "$delivery.scheduled",
+                "-"
+              ]
+            }
+          },
+          "in": {
+            "$dateFromParts": {
+              "year": {
+                "$add": [
+                  2000,
+                  {
+                    "$toInt": {
+                      "$arrayElemAt": [
+                        "$$a",
+                        2
+                      ]
+                    }
+                  }
+                ]
+              },
+              "month": {
+                "$add": [
+                  1,
+                  {
+                    "$indexOfArray": [
+                      [
+                        "Jan",
+                        "Feb",
+                        "Mar",
+                        "Apr",
+                        "May",
+                        "Jun",
+                        "Jul",
+                        "Aug",
+                        "Sep",
+                        "Oct",
+                        "Nov",
+                        "Dec"
+                      ],
+                      {
+                        "$arrayElemAt": [
+                          "$$a",
+                          1
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              "day": {
+                "$toInt": {
+                  "$arrayElemAt": [
+                    "$$a",
+                    0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "delivery.actual": {
+        "$let": {
+          "vars": {
+            "a": {
+              "$split": [
+                "$delivery.actual",
+                "-"
+              ]
+            }
+          },
+          "in": {
+            "$dateFromParts": {
+              "year": {
+                "$add": [
+                  2000,
+                  {
+                    "$toInt": {
+                      "$arrayElemAt": [
+                        "$$a",
+                        2
+                      ]
+                    }
+                  }
+                ]
+              },
+              "month": {
+                "$add": [
+                  1,
+                  {
+                    "$indexOfArray": [
+                      [
+                        "Jan",
+                        "Feb",
+                        "Mar",
+                        "Apr",
+                        "May",
+                        "Jun",
+                        "Jul",
+                        "Aug",
+                        "Sep",
+                        "Oct",
+                        "Nov",
+                        "Dec"
+                      ],
+                      {
+                        "$arrayElemAt": [
+                          "$$a",
+                          1
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              "day": {
+                "$toInt": {
+                  "$arrayElemAt": [
+                    "$$a",
+                    0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "commercial.quantity": {
+        "$convert": {
+          "input": "$commercial.quantity",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "commercial.lineValue": {
+        "$convert": {
+          "input": "$commercial.lineValue",
+          "to": "double",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "commercial.packPrice": {
+        "$convert": {
+          "input": "$commercial.packPrice",
+          "to": "double",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "commercial.freight": {
+        "$convert": {
+          "input": "$commercial.freight",
+          "to": "double",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "commercial.weight": {
+        "$convert": {
+          "input": "$commercial.weight",
+          "to": "double",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "order.mode": {
+        "$cond": [
+          {
+            "$eq": [
+              "$order.mode",
+              "N/A"
+            ]
+          },
+          null,
+          "$order.mode"
+        ]
+      }
+    }
+  },
+  {
+    "$set": {
+      "delivery.delayDays": {
+        "$dateDiff": {
+          "startDate": "$delivery.scheduled",
+          "endDate": "$delivery.actual",
+          "unit": "day"
+        }
+      }
+    }
+  },
+  {
+    "$set": {
+      "delivery.status": {
+        "$cond": [
+          {
+            "$gt": [
+              "$delivery.delayDays",
+              0
+            ]
+          },
+          "Late",
+          "On time or early"
+        ]
+      },
+      "commercial.priceVariance": {
+        "$round": [
+          {
+            "$subtract": [
+              "$commercial.lineValue",
+              {
+                "$multiply": [
+                  "$commercial.quantity",
+                  "$commercial.packPrice"
+                ]
+              }
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$merge": {
+      "into": "shipment_lines_clean",
+      "on": "_id",
+      "whenMatched": "replace",
+      "whenNotMatched": "insert"
+    }
+  }
+]

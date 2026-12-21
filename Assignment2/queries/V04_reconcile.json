@@ -1,0 +1,86 @@
+[
+  {
+    "$lookup": {
+      "from": "shipment_lines_raw",
+      "localField": "_id",
+      "foreignField": "_id",
+      "as": "raw"
+    }
+  },
+  {
+    "$group": {
+      "_id": null,
+      "cleanRows": {
+        "$sum": 1
+      },
+      "noSingleRaw": {
+        "$sum": {
+          "$cond": [
+            {
+              "$ne": [
+                {
+                  "$size": "$raw"
+                },
+                1
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "valueMismatch": {
+        "$sum": {
+          "$cond": [
+            {
+              "$ne": [
+                "$commercial.lineValue",
+                {
+                  "$convert": {
+                    "input": {
+                      "$arrayElemAt": [
+                        "$raw.commercial.lineValue",
+                        0
+                      ]
+                    },
+                    "to": "double",
+                    "onError": null,
+                    "onNull": null
+                  }
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "quantityMismatch": {
+        "$sum": {
+          "$cond": [
+            {
+              "$ne": [
+                "$commercial.quantity",
+                {
+                  "$convert": {
+                    "input": {
+                      "$arrayElemAt": [
+                        "$raw.commercial.quantity",
+                        0
+                      ]
+                    },
+                    "to": "int",
+                    "onError": null,
+                    "onNull": null
+                  }
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  }
+]

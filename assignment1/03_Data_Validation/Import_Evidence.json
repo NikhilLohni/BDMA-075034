@@ -1,0 +1,12 @@
+[
+  {
+    "offset": 0,
+    "expected": 100,
+    "inserted": 100
+  },
+  {
+    "offset": 100,
+    "expected": 100,
+    "inserted": 100
+  }
+]

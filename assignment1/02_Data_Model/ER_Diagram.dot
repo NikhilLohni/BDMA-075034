@@ -1,0 +1,12 @@
+digraph G {
+graph [rankdir=LR,bgcolor=white,pad=.3,nodesep=.5,ranksep=.7,label="Pharmaceutical batch inventory | Embedded model",labelloc=t,fontsize=20,fontname="Arial"];
+node [shape=record,fontname="Arial",fontsize=12,style=filled,fillcolor="#f5f5f5"];
+edge [fontname="Arial",fontsize=10];
+batch [label="{Batch snapshot|_id (storage key)\lbatchId (business key)\lsnapshotDate\l}"];
+product [label="{Product|sku\lname\lcategory\lunitCost (INR)\l}"];
+supplier [label="{Supplier|supplierId\lname\l}"];
+inventory [label="{Inventory|warehouse (nullable)\lreceivedDate, expiryDate\lquantity, status\lstockValue\ldaysToExpiry, expiryBand\l}"];
+batch -> product [label="embeds 1"];
+batch -> supplier [label="embeds 1"];
+batch -> inventory [label="embeds 1"];
+}

@@ -1,0 +1,14 @@
+{
+  "documents": [
+    {
+      "_id": null,
+      "lines": 10324,
+      "late": 1186,
+      "lateValueUSD": 259034270.94,
+      "avgLateDays": 21.37,
+      "latePct": 11.49
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

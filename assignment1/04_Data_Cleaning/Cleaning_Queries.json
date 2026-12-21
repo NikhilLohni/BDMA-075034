@@ -1,0 +1,234 @@
+[
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$group": {
+      "_id": "$batchId",
+      "doc": {
+        "$first": "$$ROOT"
+      }
+    }
+  },
+  {
+    "$replaceRoot": {
+      "newRoot": "$doc"
+    }
+  },
+  {
+    "$set": {
+      "snapshotDate": {
+        "$dateFromString": {
+          "dateString": {
+            "$replaceAll": {
+              "input": "$snapshotDate",
+              "find": "/",
+              "replacement": "-"
+            }
+          },
+          "format": "%Y-%m-%d",
+          "timezone": "UTC",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "inventory.receivedDate": {
+        "$dateFromString": {
+          "dateString": {
+            "$replaceAll": {
+              "input": "$inventory.receivedDate",
+              "find": "/",
+              "replacement": "-"
+            }
+          },
+          "format": "%Y-%m-%d",
+          "timezone": "UTC",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "inventory.expiryDate": {
+        "$dateFromString": {
+          "dateString": {
+            "$replaceAll": {
+              "input": "$inventory.expiryDate",
+              "find": "/",
+              "replacement": "-"
+            }
+          },
+          "format": "%Y-%m-%d",
+          "timezone": "UTC",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "inventory.quantity": {
+        "$convert": {
+          "input": "$inventory.quantity",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "product.category": {
+        "$switch": {
+          "branches": [
+            {
+              "case": {
+                "$eq": [
+                  {
+                    "$toLower": "$product.category"
+                  },
+                  "tablets"
+                ]
+              },
+              "then": "Tablets"
+            },
+            {
+              "case": {
+                "$eq": [
+                  {
+                    "$toLower": "$product.category"
+                  },
+                  "capsules"
+                ]
+              },
+              "then": "Capsules"
+            },
+            {
+              "case": {
+                "$eq": [
+                  {
+                    "$toLower": "$product.category"
+                  },
+                  "liquids"
+                ]
+              },
+              "then": "Liquids"
+            },
+            {
+              "case": {
+                "$eq": [
+                  {
+                    "$toLower": "$product.category"
+                  },
+                  "topicals"
+                ]
+              },
+              "then": "Topicals"
+            }
+          ],
+          "default": "$product.category"
+        }
+      },
+      "inventory.status": {
+        "$switch": {
+          "branches": [
+            {
+              "case": {
+                "$eq": [
+                  {
+                    "$toLower": "$inventory.status"
+                  },
+                  "available"
+                ]
+              },
+              "then": "Available"
+            },
+            {
+              "case": {
+                "$eq": [
+                  {
+                    "$toLower": "$inventory.status"
+                  },
+                  "expired"
+                ]
+              },
+              "then": "Expired"
+            },
+            {
+              "case": {
+                "$eq": [
+                  {
+                    "$toLower": "$inventory.status"
+                  },
+                  "out of stock"
+                ]
+              },
+              "then": "Out of stock"
+            }
+          ],
+          "default": "$inventory.status"
+        }
+      }
+    }
+  },
+  {
+    "$match": {
+      "inventory.quantity": {
+        "$gte": 0
+      }
+    }
+  },
+  {
+    "$set": {
+      "inventory.stockValue": {
+        "$multiply": [
+          "$inventory.quantity",
+          "$product.unitCost"
+        ]
+      },
+      "inventory.daysToExpiry": {
+        "$dateDiff": {
+          "startDate": "$snapshotDate",
+          "endDate": "$inventory.expiryDate",
+          "unit": "day",
+          "timezone": "UTC"
+        }
+      }
+    }
+  },
+  {
+    "$set": {
+      "inventory.expiryBand": {
+        "$switch": {
+          "branches": [
+            {
+              "case": {
+                "$lt": [
+                  "$inventory.daysToExpiry",
+                  0
+                ]
+              },
+              "then": "Expired"
+            },
+            {
+              "case": {
+                "$lte": [
+                  "$inventory.daysToExpiry",
+                  30
+                ]
+              },
+              "then": "0-30 days"
+            },
+            {
+              "case": {
+                "$lte": [
+                  "$inventory.daysToExpiry",
+                  90
+                ]
+              },
+              "then": "31-90 days"
+            }
+          ],
+          "default": "91+ days"
+        }
+      }
+    }
+  },
+  {
+    "$out": "batches_cleaned"
+  }
+]

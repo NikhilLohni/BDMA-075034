@@ -1,0 +1,12 @@
+{
+  "documents": [
+    {
+      "_id": null,
+      "records": 192,
+      "dayMismatch": 0,
+      "bandMismatch": 0
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

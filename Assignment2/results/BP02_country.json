@@ -1,0 +1,350 @@
+{
+  "documents": [
+    {
+      "_id": "Burundi",
+      "lines": 98,
+      "late": 38,
+      "lateValueUSD": 811652.12,
+      "avgLateDays": 11.24,
+      "latePct": 38.78
+    },
+    {
+      "_id": "Senegal",
+      "lines": 3,
+      "late": 1,
+      "lateValueUSD": 1864,
+      "avgLateDays": 3,
+      "latePct": 33.33
+    },
+    {
+      "_id": "Togo",
+      "lines": 3,
+      "late": 1,
+      "lateValueUSD": 523.2,
+      "avgLateDays": 24,
+      "latePct": 33.33
+    },
+    {
+      "_id": "Congo, DRC",
+      "lines": 333,
+      "late": 83,
+      "lateValueUSD": 1683272.31,
+      "avgLateDays": 65.59,
+      "latePct": 24.92
+    },
+    {
+      "_id": "Benin",
+      "lines": 13,
+      "late": 3,
+      "lateValueUSD": 128237.74,
+      "avgLateDays": 20.33,
+      "latePct": 23.08
+    },
+    {
+      "_id": "Mozambique",
+      "lines": 631,
+      "late": 116,
+      "lateValueUSD": 53259611.47,
+      "avgLateDays": 20.99,
+      "latePct": 18.38
+    },
+    {
+      "_id": "Zambia",
+      "lines": 683,
+      "late": 108,
+      "lateValueUSD": 33453393.04,
+      "avgLateDays": 16.11,
+      "latePct": 15.81
+    },
+    {
+      "_id": "Zimbabwe",
+      "lines": 538,
+      "late": 77,
+      "lateValueUSD": 16211086.21,
+      "avgLateDays": 15.56,
+      "latePct": 14.31
+    },
+    {
+      "_id": "Ghana",
+      "lines": 58,
+      "late": 8,
+      "lateValueUSD": 1122544.75,
+      "avgLateDays": 25.38,
+      "latePct": 13.79
+    },
+    {
+      "_id": "Guatemala",
+      "lines": 15,
+      "late": 2,
+      "lateValueUSD": 180346.46,
+      "avgLateDays": 10,
+      "latePct": 13.33
+    },
+    {
+      "_id": "South Sudan",
+      "lines": 164,
+      "late": 21,
+      "lateValueUSD": 171132.02,
+      "avgLateDays": 11.95,
+      "latePct": 12.8
+    },
+    {
+      "_id": "Tanzania",
+      "lines": 519,
+      "late": 66,
+      "lateValueUSD": 19606062.44,
+      "avgLateDays": 20.83,
+      "latePct": 12.72
+    },
+    {
+      "_id": "Kenya",
+      "lines": 111,
+      "late": 14,
+      "lateValueUSD": 5669739,
+      "avgLateDays": 11.93,
+      "latePct": 12.61
+    },
+    {
+      "_id": "Uganda",
+      "lines": 779,
+      "late": 98,
+      "lateValueUSD": 16871823.08,
+      "avgLateDays": 11.91,
+      "latePct": 12.58
+    },
+    {
+      "_id": "Libya",
+      "lines": 8,
+      "late": 1,
+      "lateValueUSD": 15488,
+      "avgLateDays": 3,
+      "latePct": 12.5
+    },
+    {
+      "_id": "Côte d'Ivoire",
+      "lines": 1083,
+      "late": 134,
+      "lateValueUSD": 17476127.74,
+      "avgLateDays": 15.19,
+      "latePct": 12.37
+    },
+    {
+      "_id": "Nigeria",
+      "lines": 1194,
+      "late": 142,
+      "lateValueUSD": 49758109.31,
+      "avgLateDays": 14.74,
+      "latePct": 11.89
+    },
+    {
+      "_id": "Guyana",
+      "lines": 237,
+      "late": 24,
+      "lateValueUSD": 249712.24,
+      "avgLateDays": 7.79,
+      "latePct": 10.13
+    },
+    {
+      "_id": "Haiti",
+      "lines": 655,
+      "late": 62,
+      "lateValueUSD": 4774703.99,
+      "avgLateDays": 12.44,
+      "latePct": 9.47
+    },
+    {
+      "_id": "Cameroon",
+      "lines": 75,
+      "late": 7,
+      "lateValueUSD": 1850897.7,
+      "avgLateDays": 10.71,
+      "latePct": 9.33
+    },
+    {
+      "_id": "Rwanda",
+      "lines": 430,
+      "late": 37,
+      "lateValueUSD": 7206078.09,
+      "avgLateDays": 16.43,
+      "latePct": 8.6
+    },
+    {
+      "_id": "Swaziland",
+      "lines": 35,
+      "late": 3,
+      "lateValueUSD": 696396.42,
+      "avgLateDays": 5.67,
+      "latePct": 8.57
+    },
+    {
+      "_id": "South Africa",
+      "lines": 1406,
+      "late": 115,
+      "lateValueUSD": 24787632.4,
+      "avgLateDays": 40.3,
+      "latePct": 8.18
+    },
+    {
+      "_id": "Dominican Republic",
+      "lines": 52,
+      "late": 4,
+      "lateValueUSD": 134436.97,
+      "avgLateDays": 20.5,
+      "latePct": 7.69
+    },
+    {
+      "_id": "Ethiopia",
+      "lines": 216,
+      "late": 12,
+      "lateValueUSD": 1191425.51,
+      "avgLateDays": 12.92,
+      "latePct": 5.56
+    },
+    {
+      "_id": "Botswana",
+      "lines": 70,
+      "late": 2,
+      "lateValueUSD": 414256.5,
+      "avgLateDays": 15,
+      "latePct": 2.86
+    },
+    {
+      "_id": "Namibia",
+      "lines": 95,
+      "late": 1,
+      "lateValueUSD": 643807.83,
+      "avgLateDays": 13,
+      "latePct": 1.05
+    },
+    {
+      "_id": "Vietnam",
+      "lines": 688,
+      "late": 6,
+      "lateValueUSD": 663910.4,
+      "avgLateDays": 20.67,
+      "latePct": 0.87
+    },
+    {
+      "_id": "Afghanistan",
+      "lines": 3,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Angola",
+      "lines": 7,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Belize",
+      "lines": 1,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Burkina Faso",
+      "lines": 2,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Guinea",
+      "lines": 1,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Kazakhstan",
+      "lines": 2,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Kyrgyzstan",
+      "lines": 2,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Lebanon",
+      "lines": 8,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Lesotho",
+      "lines": 4,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Liberia",
+      "lines": 6,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Malawi",
+      "lines": 14,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Mali",
+      "lines": 17,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Pakistan",
+      "lines": 15,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Sierra Leone",
+      "lines": 4,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    },
+    {
+      "_id": "Sudan",
+      "lines": 46,
+      "late": 0,
+      "lateValueUSD": 0,
+      "avgLateDays": null,
+      "latePct": 0
+    }
+  ],
+  "count": 43,
+  "appliedLimits": []
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "$set": {
+      "expectedDays": {
+        "$dateDiff": {
+          "startDate": "$snapshotDate",
+          "endDate": "$inventory.expiryDate",
+          "unit": "day",
+          "timezone": "UTC"
+        }
+      }
+    }
+  },
+  {
+    "$set": {
+      "expectedBand": {
+        "$switch": {
+          "branches": [
+            {
+              "case": {
+                "$lt": [
+                  "$expectedDays",
+                  0
+                ]
+              },
+              "then": "Expired"
+            },
+            {
+              "case": {
+                "$lte": [
+                  "$expectedDays",
+                  30
+                ]
+              },
+              "then": "0-30 days"
+            },
+            {
+              "case": {
+                "$lte": [
+                  "$expectedDays",
+                  90
+                ]
+              },
+              "then": "31-90 days"
+            }
+          ],
+          "default": "91+ days"
+        }
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": null,
+      "records": {
+        "$sum": 1
+      },
+      "dayMismatch": {
+        "$sum": {
+          "$cond": [
+            {
+              "$ne": [
+                "$expectedDays",
+                "$inventory.daysToExpiry"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "bandMismatch": {
+        "$sum": {
+          "$cond": [
+            {
+              "$ne": [
+                "$expectedBand",
+                "$inventory.expiryBand"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  }
+]

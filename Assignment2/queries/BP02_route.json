@@ -1,0 +1,90 @@
+[
+  {
+    "$group": {
+      "_id": "$order.route",
+      "lines": {
+        "$sum": 1
+      },
+      "late": {
+        "$sum": {
+          "$cond": [
+            {
+              "$gt": [
+                "$delivery.delayDays",
+                0
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "lateValueUSD": {
+        "$sum": {
+          "$cond": [
+            {
+              "$gt": [
+                "$delivery.delayDays",
+                0
+              ]
+            },
+            "$commercial.lineValue",
+            0
+          ]
+        }
+      },
+      "avgLateDays": {
+        "$avg": {
+          "$cond": [
+            {
+              "$gt": [
+                "$delivery.delayDays",
+                0
+              ]
+            },
+            "$delivery.delayDays",
+            null
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$set": {
+      "latePct": {
+        "$round": [
+          {
+            "$multiply": [
+              100,
+              {
+                "$divide": [
+                  "$late",
+                  "$lines"
+                ]
+              }
+            ]
+          },
+          2
+        ]
+      },
+      "lateValueUSD": {
+        "$round": [
+          "$lateValueUSD",
+          2
+        ]
+      },
+      "avgLateDays": {
+        "$round": [
+          "$avgLateDays",
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "latePct": -1,
+      "_id": 1
+    }
+  }
+]

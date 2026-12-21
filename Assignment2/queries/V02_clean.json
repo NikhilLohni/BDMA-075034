@@ -1,0 +1,340 @@
+[
+  {
+    "$group": {
+      "_id": null,
+      "rows": {
+        "$sum": 1
+      },
+      "minId": {
+        "$min": "$_id"
+      },
+      "maxId": {
+        "$max": "$_id"
+      },
+      "countries": {
+        "$addToSet": "$order.country"
+      },
+      "missingKey": {
+        "$sum": {
+          "$cond": [
+            {
+              "$or": [
+                {
+                  "$eq": [
+                    "$order.po",
+                    ""
+                  ]
+                },
+                {
+                  "$eq": [
+                    "$order.shipmentRef",
+                    ""
+                  ]
+                },
+                {
+                  "$eq": [
+                    "$order.country",
+                    ""
+                  ]
+                },
+                {
+                  "$eq": [
+                    "$product.group",
+                    ""
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "qtyInvalid": {
+        "$sum": {
+          "$cond": [
+            {
+              "$lte": [
+                {
+                  "$convert": {
+                    "input": "$commercial.quantity",
+                    "to": "int",
+                    "onError": null,
+                    "onNull": null
+                  }
+                },
+                0
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "valueInvalid": {
+        "$sum": {
+          "$cond": [
+            {
+              "$or": [
+                {
+                  "$eq": [
+                    {
+                      "$convert": {
+                        "input": "$commercial.lineValue",
+                        "to": "double",
+                        "onError": null,
+                        "onNull": null
+                      }
+                    },
+                    null
+                  ]
+                },
+                {
+                  "$lt": [
+                    {
+                      "$convert": {
+                        "input": "$commercial.lineValue",
+                        "to": "double",
+                        "onError": null,
+                        "onNull": null
+                      }
+                    },
+                    0
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "priceInvalid": {
+        "$sum": {
+          "$cond": [
+            {
+              "$or": [
+                {
+                  "$eq": [
+                    {
+                      "$convert": {
+                        "input": "$commercial.packPrice",
+                        "to": "double",
+                        "onError": null,
+                        "onNull": null
+                      }
+                    },
+                    null
+                  ]
+                },
+                {
+                  "$lt": [
+                    {
+                      "$convert": {
+                        "input": "$commercial.packPrice",
+                        "to": "double",
+                        "onError": null,
+                        "onNull": null
+                      }
+                    },
+                    0
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "quantityStrings": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                {
+                  "$type": "$commercial.quantity"
+                },
+                "string"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "dateStrings": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                {
+                  "$type": "$delivery.actual"
+                },
+                "string"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "modeUnknown": {
+        "$sum": {
+          "$cond": [
+            {
+              "$in": [
+                "$order.mode",
+                [
+                  "N/A",
+                  null
+                ]
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "freightUnavailable": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                {
+                  "$convert": {
+                    "input": "$commercial.freight",
+                    "to": "double",
+                    "onError": null,
+                    "onNull": null
+                  }
+                },
+                null
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "weightUnavailable": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                {
+                  "$convert": {
+                    "input": "$commercial.weight",
+                    "to": "double",
+                    "onError": null,
+                    "onNull": null
+                  }
+                },
+                null
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "zeroValue": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                {
+                  "$convert": {
+                    "input": "$commercial.lineValue",
+                    "to": "double",
+                    "onError": null,
+                    "onNull": null
+                  }
+                },
+                0
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "priceMismatch": {
+        "$sum": {
+          "$cond": [
+            {
+              "$gt": [
+                {
+                  "$abs": {
+                    "$subtract": [
+                      {
+                        "$convert": {
+                          "input": "$commercial.lineValue",
+                          "to": "double",
+                          "onError": null,
+                          "onNull": null
+                        }
+                      },
+                      {
+                        "$multiply": [
+                          {
+                            "$convert": {
+                              "input": "$commercial.quantity",
+                              "to": "int",
+                              "onError": null,
+                              "onNull": null
+                            }
+                          },
+                          {
+                            "$convert": {
+                              "input": "$commercial.packPrice",
+                              "to": "double",
+                              "onError": null,
+                              "onNull": null
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                0.010001
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "totalValue": {
+        "$sum": {
+          "$convert": {
+            "input": "$commercial.lineValue",
+            "to": "double",
+            "onError": null,
+            "onNull": null
+          }
+        }
+      },
+      "dateStart": {
+        "$min": "$delivery.actual"
+      },
+      "dateEnd": {
+        "$max": "$delivery.actual"
+      }
+    }
+  },
+  {
+    "$set": {
+      "countries": {
+        "$size": "$countries"
+      },
+      "totalValue": {
+        "$round": [
+          "$totalValue",
+          2
+        ]
+      }
+    }
+  }
+]

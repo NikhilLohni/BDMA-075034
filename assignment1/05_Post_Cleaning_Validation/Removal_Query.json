@@ -1,0 +1,40 @@
+[
+  {
+    "$lookup": {
+      "from": "batches_cleaned",
+      "localField": "_id",
+      "foreignField": "_id",
+      "as": "clean"
+    }
+  },
+  {
+    "$facet": {
+      "rawCount": [
+        {
+          "$count": "records"
+        }
+      ],
+      "removed": [
+        {
+          "$match": {
+            "clean.0": {
+              "$exists": false
+            }
+          }
+        },
+        {
+          "$project": {
+            "_id": 1,
+            "batchId": 1,
+            "inventory.quantity": 1
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ]
+    }
+  }
+]

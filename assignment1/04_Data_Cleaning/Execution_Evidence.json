@@ -1,0 +1,11 @@
+{
+  "database": "pharma_inventory_nikhil",
+  "source": "batches_raw",
+  "destination": "batches_cleaned",
+  "success": true,
+  "result": {
+    "documents": [],
+    "count": "indeterminate",
+    "appliedLimits": []
+  }
+}

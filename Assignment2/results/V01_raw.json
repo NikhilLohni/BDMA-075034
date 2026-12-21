@@ -1,0 +1,31 @@
+{
+  "documents": [
+    {
+      "_id": null,
+      "rows": 10324,
+      "minId": 1,
+      "maxId": 86823,
+      "countries": 43,
+      "missingKey": 0,
+      "qtyInvalid": 0,
+      "valueInvalid": 0,
+      "priceInvalid": 0,
+      "quantityStrings": 10324,
+      "dateStrings": 10324,
+      "modeUnknown": 360,
+      "freightUnavailable": 4126,
+      "weightUnavailable": 3952,
+      "zeroValue": 17,
+      "priceMismatch": 598,
+      "totalValue": 1627584457.29,
+      "dateStart": {
+        "$date": "2006-05-02T00:00:00.000Z"
+      },
+      "dateEnd": {
+        "$date": "2015-09-14T00:00:00.000Z"
+      }
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

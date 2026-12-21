@@ -1,0 +1,698 @@
+[
+  {
+    "$set": {
+      "_q": {
+        "$convert": {
+          "input": "$inventory.quantity",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "_snap": {
+        "$cond": [
+          {
+            "$eq": [
+              {
+                "$type": "$snapshotDate"
+              },
+              "date"
+            ]
+          },
+          "$snapshotDate",
+          {
+            "$dateFromString": {
+              "dateString": {
+                "$replaceAll": {
+                  "input": "$snapshotDate",
+                  "find": "/",
+                  "replacement": "-"
+                }
+              },
+              "format": "%Y-%m-%d",
+              "timezone": "UTC",
+              "onError": null,
+              "onNull": null
+            }
+          }
+        ]
+      },
+      "_rec": {
+        "$cond": [
+          {
+            "$eq": [
+              {
+                "$type": "$inventory.receivedDate"
+              },
+              "date"
+            ]
+          },
+          "$inventory.receivedDate",
+          {
+            "$dateFromString": {
+              "dateString": {
+                "$replaceAll": {
+                  "input": "$inventory.receivedDate",
+                  "find": "/",
+                  "replacement": "-"
+                }
+              },
+              "format": "%Y-%m-%d",
+              "timezone": "UTC",
+              "onError": null,
+              "onNull": null
+            }
+          }
+        ]
+      },
+      "_exp": {
+        "$cond": [
+          {
+            "$eq": [
+              {
+                "$type": "$inventory.expiryDate"
+              },
+              "date"
+            ]
+          },
+          "$inventory.expiryDate",
+          {
+            "$dateFromString": {
+              "dateString": {
+                "$replaceAll": {
+                  "input": "$inventory.expiryDate",
+                  "find": "/",
+                  "replacement": "-"
+                }
+              },
+              "format": "%Y-%m-%d",
+              "timezone": "UTC",
+              "onError": null,
+              "onNull": null
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$facet": {
+      "summary": [
+        {
+          "$group": {
+            "_id": null,
+            "records": {
+              "$sum": 1
+            },
+            "badBatchID": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$not": [
+                      {
+                        "$regexMatch": {
+                          "input": {
+                            "$ifNull": [
+                              "$batchId",
+                              ""
+                            ]
+                          },
+                          "regex": "^LOT[0-9]{4}$"
+                        }
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "missingWarehouse": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      "$inventory.warehouse",
+                      null
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "invalidWarehouse": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$not": [
+                      {
+                        "$in": [
+                          "$inventory.warehouse",
+                          [
+                            "Delhi DC",
+                            "Mumbai DC",
+                            "Pune DC",
+                            null
+                          ]
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "missingSkuOrSupplier": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$or": [
+                      {
+                        "$eq": [
+                          {
+                            "$ifNull": [
+                              "$product.sku",
+                              ""
+                            ]
+                          },
+                          ""
+                        ]
+                      },
+                      {
+                        "$eq": [
+                          {
+                            "$ifNull": [
+                              "$supplier.supplierId",
+                              ""
+                            ]
+                          },
+                          ""
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "stringQuantity": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      {
+                        "$type": "$inventory.quantity"
+                      },
+                      "string"
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "invalidQuantity": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$or": [
+                      {
+                        "$eq": [
+                          "$_q",
+                          null
+                        ]
+                      },
+                      {
+                        "$lt": [
+                          "$_q",
+                          0
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "nonDateRecords": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$or": [
+                      {
+                        "$ne": [
+                          {
+                            "$type": "$snapshotDate"
+                          },
+                          "date"
+                        ]
+                      },
+                      {
+                        "$ne": [
+                          {
+                            "$type": "$inventory.receivedDate"
+                          },
+                          "date"
+                        ]
+                      },
+                      {
+                        "$ne": [
+                          {
+                            "$type": "$inventory.expiryDate"
+                          },
+                          "date"
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "slashExpiry": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$cond": [
+                      {
+                        "$eq": [
+                          {
+                            "$type": "$inventory.expiryDate"
+                          },
+                          "string"
+                        ]
+                      },
+                      {
+                        "$regexMatch": {
+                          "input": "$inventory.expiryDate",
+                          "regex": "/"
+                        }
+                      },
+                      false
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "invalidDateOrder": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$or": [
+                      {
+                        "$eq": [
+                          "$_snap",
+                          null
+                        ]
+                      },
+                      {
+                        "$eq": [
+                          "$_rec",
+                          null
+                        ]
+                      },
+                      {
+                        "$eq": [
+                          "$_exp",
+                          null
+                        ]
+                      },
+                      {
+                        "$gt": [
+                          "$_rec",
+                          "$_snap"
+                        ]
+                      },
+                      {
+                        "$lte": [
+                          "$_exp",
+                          "$_rec"
+                        ]
+                      },
+                      {
+                        "$ne": [
+                          "$_snap",
+                          {
+                            "$dateFromString": {
+                              "dateString": "2026-11-30"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "invalidPrice": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$lte": [
+                      "$product.unitCost",
+                      0
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "invalidCategory": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$not": [
+                      {
+                        "$in": [
+                          "$product.category",
+                          [
+                            "Tablets",
+                            "Capsules",
+                            "Liquids",
+                            "Topicals"
+                          ]
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "invalidStatus": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$not": [
+                      {
+                        "$in": [
+                          "$inventory.status",
+                          [
+                            "Available",
+                            "Expired",
+                            "Out of stock"
+                          ]
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "statusMismatchValidQuantity": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$and": [
+                      {
+                        "$gte": [
+                          "$_q",
+                          0
+                        ]
+                      },
+                      {
+                        "$ne": [
+                          {
+                            "$toLower": "$inventory.status"
+                          },
+                          {
+                            "$toLower": {
+                              "$switch": {
+                                "branches": [
+                                  {
+                                    "case": {
+                                      "$lt": [
+                                        "$_exp",
+                                        "$_snap"
+                                      ]
+                                    },
+                                    "then": "Expired"
+                                  },
+                                  {
+                                    "case": {
+                                      "$eq": [
+                                        "$_q",
+                                        0
+                                      ]
+                                    },
+                                    "then": "Out of stock"
+                                  }
+                                ],
+                                "default": "Available"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "stockValueMismatch": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$ne": [
+                      "$inventory.stockValue",
+                      {
+                        "$multiply": [
+                          "$_q",
+                          "$product.unitCost"
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "stockValueMismatchValidQuantity": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$and": [
+                      {
+                        "$gte": [
+                          "$_q",
+                          0
+                        ]
+                      },
+                      {
+                        "$ne": [
+                          "$inventory.stockValue",
+                          {
+                            "$multiply": [
+                              "$_q",
+                              "$product.unitCost"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "duplicateBatchIDs": [
+        {
+          "$group": {
+            "_id": "$batchId",
+            "n": {
+              "$sum": 1
+            },
+            "ids": {
+              "$push": "$_id"
+            },
+            "payloads": {
+              "$addToSet": {
+                "snapshotDate": "$snapshotDate",
+                "product": "$product",
+                "supplier": "$supplier",
+                "inventory": "$inventory"
+              }
+            }
+          }
+        },
+        {
+          "$match": {
+            "n": {
+              "$gt": 1
+            }
+          }
+        },
+        {
+          "$project": {
+            "n": 1,
+            "ids": 1,
+            "distinctPayloads": {
+              "$size": "$payloads"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "quantityTypes": [
+        {
+          "$group": {
+            "_id": {
+              "$type": "$inventory.quantity"
+            },
+            "batches": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "expiryTypes": [
+        {
+          "$group": {
+            "_id": {
+              "$type": "$inventory.expiryDate"
+            },
+            "batches": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "status": [
+        {
+          "$group": {
+            "_id": "$inventory.status",
+            "batches": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "category": [
+        {
+          "$group": {
+            "_id": "$product.category",
+            "batches": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "skuConflicts": [
+        {
+          "$group": {
+            "_id": "$product.sku",
+            "attributes": {
+              "$addToSet": {
+                "name": "$product.name",
+                "category": {
+                  "$toLower": "$product.category"
+                },
+                "cost": "$product.unitCost"
+              }
+            }
+          }
+        },
+        {
+          "$match": {
+            "attributes.1": {
+              "$exists": true
+            }
+          }
+        }
+      ],
+      "supplierConflicts": [
+        {
+          "$group": {
+            "_id": "$supplier.supplierId",
+            "names": {
+              "$addToSet": "$supplier.name"
+            }
+          }
+        },
+        {
+          "$match": {
+            "names.1": {
+              "$exists": true
+            }
+          }
+        }
+      ],
+      "coverage": [
+        {
+          "$group": {
+            "_id": null,
+            "skus": {
+              "$addToSet": "$product.sku"
+            },
+            "suppliers": {
+              "$addToSet": "$supplier.supplierId"
+            },
+            "minQty": {
+              "$min": "$_q"
+            },
+            "maxQty": {
+              "$max": "$_q"
+            }
+          }
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "skus": {
+              "$size": "$skus"
+            },
+            "suppliers": {
+              "$size": "$suppliers"
+            },
+            "minQty": 1,
+            "maxQty": 1
+          }
+        }
+      ]
+    }
+  }
+]

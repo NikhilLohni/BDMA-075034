@@ -1,0 +1,12 @@
+{
+  "documents": [
+    {
+      "rows": 10324,
+      "missingClean": 0,
+      "multipleClean": 0,
+      "fieldMismatch": 0
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

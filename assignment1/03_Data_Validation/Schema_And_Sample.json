@@ -1,0 +1,256 @@
+{
+  "indexes": {
+    "classicIndexes": [
+      {
+        "name": "_id_",
+        "key": {
+          "_id": 1
+        }
+      }
+    ],
+    "searchIndexes": [],
+    "classicIndexesCount": 1,
+    "searchIndexesCount": 0
+  },
+  "schema": {
+    "schema": {
+      "_id": {
+        "types": [
+          {
+            "bsonType": "Number"
+          }
+        ]
+      },
+      "batchId": {
+        "types": [
+          {
+            "bsonType": "String"
+          }
+        ]
+      },
+      "snapshotDate": {
+        "types": [
+          {
+            "bsonType": "String"
+          }
+        ]
+      },
+      "product": {
+        "types": [
+          {
+            "bsonType": "Document",
+            "fields": {
+              "sku": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              },
+              "name": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              },
+              "category": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              },
+              "unitCost": {
+                "types": [
+                  {
+                    "bsonType": "Number"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "supplier": {
+        "types": [
+          {
+            "bsonType": "Document",
+            "fields": {
+              "supplierId": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              },
+              "name": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "inventory": {
+        "types": [
+          {
+            "bsonType": "Document",
+            "fields": {
+              "warehouse": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  },
+                  {
+                    "bsonType": "Null"
+                  }
+                ]
+              },
+              "receivedDate": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              },
+              "expiryDate": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              },
+              "quantity": {
+                "types": [
+                  {
+                    "bsonType": "Number"
+                  },
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              },
+              "status": {
+                "types": [
+                  {
+                    "bsonType": "String"
+                  }
+                ]
+              },
+              "stockValue": {
+                "types": [
+                  {
+                    "bsonType": "Number"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fieldsCount": 6
+  },
+  "sample": {
+    "documents": [
+      {
+        "_id": 5,
+        "batchId": "LOT0005",
+        "snapshotDate": "2026-11-30",
+        "product": {
+          "sku": "PH005",
+          "name": "Fictional Tablet E",
+          "category": "Tablets",
+          "unitCost": 20
+        },
+        "supplier": {
+          "supplierId": "SUP001",
+          "name": "Synthetic Supplier A"
+        },
+        "inventory": {
+          "warehouse": "Mumbai DC",
+          "receivedDate": "2026-07-09",
+          "expiryDate": "2027-05-11",
+          "quantity": "200",
+          "status": "Available",
+          "stockValue": 4000
+        }
+      },
+      {
+        "_id": 15,
+        "batchId": "LOT0015",
+        "snapshotDate": "2026-11-30",
+        "product": {
+          "sku": "PH003",
+          "name": "Fictional Oral Liquid C",
+          "category": "liquids",
+          "unitCost": 68
+        },
+        "supplier": {
+          "supplierId": "SUP003",
+          "name": "Synthetic Supplier C"
+        },
+        "inventory": {
+          "warehouse": "Pune DC",
+          "receivedDate": "2026-06-19",
+          "expiryDate": "2026-11-29",
+          "quantity": 200,
+          "status": "Expired",
+          "stockValue": 13600
+        }
+      },
+      {
+        "_id": 20,
+        "batchId": "LOT0020",
+        "snapshotDate": "2026-11-30",
+        "product": {
+          "sku": "PH008",
+          "name": "Fictional Gel H",
+          "category": "topicals",
+          "unitCost": 61
+        },
+        "supplier": {
+          "supplierId": "SUP004",
+          "name": "Synthetic Supplier D"
+        },
+        "inventory": {
+          "warehouse": "Pune DC",
+          "receivedDate": "2026-09-18",
+          "expiryDate": "2026-12-08",
+          "quantity": 10,
+          "status": "Available",
+          "stockValue": 610
+        }
+      },
+      {
+        "_id": 22,
+        "batchId": "LOT0022",
+        "snapshotDate": "2026-11-30",
+        "product": {
+          "sku": "PH010",
+          "name": "Fictional Capsule J",
+          "category": "Capsules",
+          "unitCost": 32
+        },
+        "supplier": {
+          "supplierId": "SUP002",
+          "name": "Synthetic Supplier B"
+        },
+        "inventory": {
+          "warehouse": "Pune DC",
+          "receivedDate": "2026-06-08",
+          "expiryDate": "2027-03-24",
+          "quantity": 150,
+          "status": "available",
+          "stockValue": 4800
+        }
+      }
+    ],
+    "queryResultsCount": 200,
+    "appliedLimits": []
+  }
+}

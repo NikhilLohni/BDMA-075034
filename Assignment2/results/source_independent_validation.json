@@ -1,0 +1,424 @@
+{
+  "quality": {
+    "rows": 10324,
+    "uniqueIDs": 10324,
+    "countries": 43,
+    "actualDateMin": "2006-05-02",
+    "actualDateMax": "2015-09-14",
+    "scheduledDateMin": "2006-05-02",
+    "scheduledDateMax": "2015-12-31",
+    "unknownModes": 360,
+    "freightNonnumeric": 4126,
+    "weightNonnumeric": 3952,
+    "priceMismatchOverCent": 598,
+    "zeroValue": 17,
+    "early": 2814,
+    "sameDay": 6324,
+    "delayMin": -372,
+    "delayMax": 192,
+    "distinctPOs": 6233,
+    "distinctShipmentRefs": 7030
+  },
+  "overall": {
+    "lines": 10324,
+    "packs": 189265090,
+    "valueUSD": "1627584457.29",
+    "late": 1186,
+    "latePct": 11.49
+  },
+  "groups": {
+    "Product Group": {
+      "HRDT": {
+        "lines": 1728,
+        "packs": 4098414,
+        "valueUSD": "213344761.81",
+        "late": 113,
+        "latePct": 6.54
+      },
+      "ARV": {
+        "lines": 8550,
+        "packs": 185008389,
+        "valueUSD": "1413220072.88",
+        "late": 1073,
+        "latePct": 12.55
+      },
+      "ACT": {
+        "lines": 16,
+        "packs": 134286,
+        "valueUSD": "664380.94",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "MRDT": {
+        "lines": 8,
+        "packs": 2978,
+        "valueUSD": "81065.1",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "ANTM": {
+        "lines": 22,
+        "packs": 21023,
+        "valueUSD": "274176.56",
+        "late": 0,
+        "latePct": 0.0
+      }
+    },
+    "Country": {
+      "Côte d'Ivoire": {
+        "lines": 1083,
+        "packs": 11898572,
+        "valueUSD": "120884500.89",
+        "late": 134,
+        "latePct": 12.37
+      },
+      "Vietnam": {
+        "lines": 688,
+        "packs": 7104544,
+        "valueUSD": "56974405.86",
+        "late": 6,
+        "latePct": 0.87
+      },
+      "Nigeria": {
+        "lines": 1194,
+        "packs": 33967950,
+        "valueUSD": "350272104.87",
+        "late": 142,
+        "latePct": 11.89
+      },
+      "Zambia": {
+        "lines": 683,
+        "packs": 28627539,
+        "valueUSD": "246988840.41",
+        "late": 108,
+        "latePct": 15.81
+      },
+      "Tanzania": {
+        "lines": 519,
+        "packs": 12482994,
+        "valueUSD": "129459495.65",
+        "late": 66,
+        "latePct": 12.72
+      },
+      "Rwanda": {
+        "lines": 430,
+        "packs": 8855350,
+        "valueUSD": "71127583.08",
+        "late": 37,
+        "latePct": 8.6
+      },
+      "Haiti": {
+        "lines": 655,
+        "packs": 5225980,
+        "valueUSD": "43502785.90",
+        "late": 62,
+        "latePct": 9.47
+      },
+      "Zimbabwe": {
+        "lines": 538,
+        "packs": 17407714,
+        "valueUSD": "104439960.51",
+        "late": 77,
+        "latePct": 14.31
+      },
+      "Ethiopia": {
+        "lines": 216,
+        "packs": 2559945,
+        "valueUSD": "19146998.67",
+        "late": 12,
+        "latePct": 5.56
+      },
+      "South Africa": {
+        "lines": 1406,
+        "packs": 22995781,
+        "valueUSD": "108670145.47",
+        "late": 115,
+        "latePct": 8.18
+      },
+      "Guyana": {
+        "lines": 237,
+        "packs": 186104,
+        "valueUSD": "4251621.47",
+        "late": 24,
+        "latePct": 10.13
+      },
+      "Namibia": {
+        "lines": 95,
+        "packs": 613658,
+        "valueUSD": "5857023.86",
+        "late": 1,
+        "latePct": 1.05
+      },
+      "Botswana": {
+        "lines": 70,
+        "packs": 119532,
+        "valueUSD": "1632899.21",
+        "late": 2,
+        "latePct": 2.86
+      },
+      "Mozambique": {
+        "lines": 631,
+        "packs": 19252134,
+        "valueUSD": "182024690.72",
+        "late": 116,
+        "latePct": 18.38
+      },
+      "Kenya": {
+        "lines": 111,
+        "packs": 570631,
+        "valueUSD": "33931560.98",
+        "late": 14,
+        "latePct": 12.61
+      },
+      "Kazakhstan": {
+        "lines": 2,
+        "packs": 100,
+        "valueUSD": "35000",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Uganda": {
+        "lines": 779,
+        "packs": 11914117,
+        "valueUSD": "96197336.16",
+        "late": 98,
+        "latePct": 12.58
+      },
+      "Kyrgyzstan": {
+        "lines": 2,
+        "packs": 1000,
+        "valueUSD": "79000",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Senegal": {
+        "lines": 3,
+        "packs": 280,
+        "valueUSD": "8864",
+        "late": 1,
+        "latePct": 33.33
+      },
+      "Benin": {
+        "lines": 13,
+        "packs": 137349,
+        "valueUSD": "787725.48",
+        "late": 3,
+        "latePct": 23.08
+      },
+      "Lesotho": {
+        "lines": 4,
+        "packs": 4618,
+        "valueUSD": "253220",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Pakistan": {
+        "lines": 15,
+        "packs": 18106,
+        "valueUSD": "1442540.00",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Swaziland": {
+        "lines": 35,
+        "packs": 515554,
+        "valueUSD": "6165993.85",
+        "late": 3,
+        "latePct": 8.57
+      },
+      "Ghana": {
+        "lines": 58,
+        "packs": 1296566,
+        "valueUSD": "6453281.10",
+        "late": 8,
+        "latePct": 13.79
+      },
+      "Angola": {
+        "lines": 7,
+        "packs": 3920,
+        "valueUSD": "198400.0",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Lebanon": {
+        "lines": 8,
+        "packs": 936,
+        "valueUSD": "9.36",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Sierra Leone": {
+        "lines": 4,
+        "packs": 6400,
+        "valueUSD": "379550",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Cameroon": {
+        "lines": 75,
+        "packs": 1790405,
+        "valueUSD": "14629170.19",
+        "late": 7,
+        "latePct": 9.33
+      },
+      "South Sudan": {
+        "lines": 164,
+        "packs": 190183,
+        "valueUSD": "2133156.73",
+        "late": 21,
+        "latePct": 12.8
+      },
+      "Burundi": {
+        "lines": 98,
+        "packs": 203212,
+        "valueUSD": "3351580.36",
+        "late": 38,
+        "latePct": 38.78
+      },
+      "Dominican Republic": {
+        "lines": 52,
+        "packs": 188139,
+        "valueUSD": "3146476.79",
+        "late": 4,
+        "latePct": 7.69
+      },
+      "Malawi": {
+        "lines": 14,
+        "packs": 501640,
+        "valueUSD": "5854456",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Congo, DRC": {
+        "lines": 333,
+        "packs": 518546,
+        "valueUSD": "5772336.35",
+        "late": 83,
+        "latePct": 24.92
+      },
+      "Sudan": {
+        "lines": 46,
+        "packs": 5565,
+        "valueUSD": "299338.4",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Mali": {
+        "lines": 17,
+        "packs": 1941,
+        "valueUSD": "146870",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Guatemala": {
+        "lines": 15,
+        "packs": 55467,
+        "valueUSD": "655249.12",
+        "late": 2,
+        "latePct": 13.33
+      },
+      "Togo": {
+        "lines": 3,
+        "packs": 13282,
+        "valueUSD": "153781.24",
+        "late": 1,
+        "latePct": 33.33
+      },
+      "Afghanistan": {
+        "lines": 3,
+        "packs": 115,
+        "valueUSD": "4617.35",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Liberia": {
+        "lines": 6,
+        "packs": 1455,
+        "valueUSD": "102840",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Burkina Faso": {
+        "lines": 2,
+        "packs": 165,
+        "valueUSD": "451.25",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Guinea": {
+        "lines": 1,
+        "packs": 50,
+        "valueUSD": "3600",
+        "late": 0,
+        "latePct": 0.0
+      },
+      "Libya": {
+        "lines": 8,
+        "packs": 27251,
+        "valueUSD": "164366.01",
+        "late": 1,
+        "latePct": 12.5
+      },
+      "Belize": {
+        "lines": 1,
+        "packs": 300,
+        "valueUSD": "630",
+        "late": 0,
+        "latePct": 0.0
+      }
+    },
+    "Shipment Mode": {
+      "Air": {
+        "lines": 6113,
+        "packs": 55895073,
+        "valueUSD": "627285937.45",
+        "late": 587,
+        "latePct": 9.6
+      },
+      "N/A": {
+        "lines": 360,
+        "packs": 3805899,
+        "valueUSD": "40365975.80",
+        "late": 4,
+        "latePct": 1.11
+      },
+      "Truck": {
+        "lines": 2830,
+        "packs": 75852947,
+        "valueUSD": "587382369.10",
+        "late": 455,
+        "latePct": 16.08
+      },
+      "Air Charter": {
+        "lines": 650,
+        "packs": 29479420,
+        "valueUSD": "246372231.15",
+        "late": 75,
+        "latePct": 11.54
+      },
+      "Ocean": {
+        "lines": 371,
+        "packs": 24231751,
+        "valueUSD": "126177943.79",
+        "late": 65,
+        "latePct": 17.52
+      }
+    },
+    "Fulfill Via": {
+      "Direct Drop": {
+        "lines": 4920,
+        "packs": 54655144,
+        "valueUSD": "542212022.34",
+        "late": 259,
+        "latePct": 5.26
+      },
+      "From RDC": {
+        "lines": 5404,
+        "packs": 134609946,
+        "valueUSD": "1085372434.95",
+        "late": 927,
+        "latePct": 17.15
+      }
+    }
+  }
+}

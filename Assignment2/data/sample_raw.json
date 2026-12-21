@@ -1,0 +1,26 @@
+{
+  "_id": 1,
+  "order": {
+    "po": "SCMS-4",
+    "shipmentRef": "ASN-8",
+    "country": "Côte d'Ivoire",
+    "route": "Direct Drop",
+    "mode": "Air"
+  },
+  "product": {
+    "group": "HRDT",
+    "subcategory": "HIV test",
+    "vendor": "RANBAXY Fine Chemicals LTD."
+  },
+  "delivery": {
+    "scheduled": "2-Jun-06",
+    "actual": "2-Jun-06"
+  },
+  "commercial": {
+    "quantity": "19",
+    "lineValue": "551",
+    "packPrice": "29",
+    "freight": "780.34",
+    "weight": "13"
+  }
+}

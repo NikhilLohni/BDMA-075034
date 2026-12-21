@@ -1,0 +1,9 @@
+# Two business problems
+
+## BP01 - Commodity procurement value concentration
+
+**Stakeholder:** procurement manager. **Decision:** prioritise commodity groups and destination portfolios for invoice/value review and supplier planning. **Population:** all 10,324 SCMS commodity lines actually delivered May 2006 to September 2015. **Metric:** sum of reported line item value (USD), share of total recorded value, line count and pack count for context. **Fields:** product.group, order.country, order.route, commercial.lineValue, commercial.quantity. Group by product/country/route; sum value and line counts; round money to cents and sort descending; divide group value by grand total for share. Rates are not ranked here. Do not treat sum of packs as standardised dosage volume or commodity value as complete cost.
+
+## BP02 - Schedule reliability
+
+**Stakeholder:** logistics operations manager. **Decision:** select routes/modes and countries for schedule performance review. **Population:** all clean lines with both dates, actual deliveries May 2006 to September 2015. **Metric:** late line rate = delivered after scheduled date / all lines in the group × 100; positive delay days averaged among late lines only. Late line value is contextual exposure, not loss. **Fields:** delivery.scheduled, delivery.actual, delivery.delayDays, order.mode, order.route, order.country, commercial.lineValue. Derive signed delay using calendar-day difference; group; count / sum; compute rate; sort. Rank destination country rates only among groups with >=100 lines, a practical volume floor to reduce unstable tiny-group rates (not statistical significance). Unknown mode is separately reported and not ranked as a known mode. Repeated lines in one shipment are not independent observations. Compare route and country mix before attributing cause.

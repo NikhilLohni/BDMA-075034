@@ -1,0 +1,22 @@
+{
+  "documents": [
+    {
+      "_id": "From RDC",
+      "lines": 5404,
+      "late": 927,
+      "lateValueUSD": 202533137.45,
+      "avgLateDays": 20.26,
+      "latePct": 17.15
+    },
+    {
+      "_id": "Direct Drop",
+      "lines": 4920,
+      "late": 259,
+      "lateValueUSD": 56501133.49,
+      "avgLateDays": 25.35,
+      "latePct": 5.26
+    }
+  ],
+  "count": 2,
+  "appliedLimits": []
+}

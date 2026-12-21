@@ -1,0 +1,71 @@
+{
+  "documents": [
+    {
+      "rawCount": [
+        {
+          "records": 200
+        }
+      ],
+      "removed": [
+        {
+          "_id": 37,
+          "batchId": "LOT0037",
+          "inventory": {
+            "quantity": -1
+          }
+        },
+        {
+          "_id": 38,
+          "batchId": "LOT0038",
+          "inventory": {
+            "quantity": -1
+          }
+        },
+        {
+          "_id": 39,
+          "batchId": "LOT0039",
+          "inventory": {
+            "quantity": -1
+          }
+        },
+        {
+          "_id": 196,
+          "batchId": "LOT0051",
+          "inventory": {
+            "quantity": 75
+          }
+        },
+        {
+          "_id": 197,
+          "batchId": "LOT0052",
+          "inventory": {
+            "quantity": 150
+          }
+        },
+        {
+          "_id": 198,
+          "batchId": "LOT0053",
+          "inventory": {
+            "quantity": 200
+          }
+        },
+        {
+          "_id": 199,
+          "batchId": "LOT0054",
+          "inventory": {
+            "quantity": 25
+          }
+        },
+        {
+          "_id": 200,
+          "batchId": "LOT0055",
+          "inventory": {
+            "quantity": 50
+          }
+        }
+      ]
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

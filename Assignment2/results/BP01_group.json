@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "_id": "ARV",
+      "lines": 8550,
+      "packs": 185008389,
+      "valueUSD": 1413220072.88
+    },
+    {
+      "_id": "HRDT",
+      "lines": 1728,
+      "packs": 4098414,
+      "valueUSD": 213344761.81
+    },
+    {
+      "_id": "ACT",
+      "lines": 16,
+      "packs": 134286,
+      "valueUSD": 664380.94
+    },
+    {
+      "_id": "ANTM",
+      "lines": 22,
+      "packs": 21023,
+      "valueUSD": 274176.56
+    },
+    {
+      "_id": "MRDT",
+      "lines": 8,
+      "packs": 2978,
+      "valueUSD": 81065.1
+    }
+  ],
+  "count": 5,
+  "appliedLimits": []
+}

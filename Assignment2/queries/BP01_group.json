@@ -1,0 +1,32 @@
+[
+  {
+    "$group": {
+      "_id": "$product.group",
+      "lines": {
+        "$sum": 1
+      },
+      "packs": {
+        "$sum": "$commercial.quantity"
+      },
+      "valueUSD": {
+        "$sum": "$commercial.lineValue"
+      }
+    }
+  },
+  {
+    "$set": {
+      "valueUSD": {
+        "$round": [
+          "$valueUSD",
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "valueUSD": -1,
+      "_id": 1
+    }
+  }
+]

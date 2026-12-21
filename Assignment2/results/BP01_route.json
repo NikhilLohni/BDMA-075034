@@ -1,0 +1,18 @@
+{
+  "documents": [
+    {
+      "_id": "From RDC",
+      "lines": 5404,
+      "packs": 134609946,
+      "valueUSD": 1085372434.95
+    },
+    {
+      "_id": "Direct Drop",
+      "lines": 4920,
+      "packs": 54655144,
+      "valueUSD": 542212022.34
+    }
+  ],
+  "count": 2,
+  "appliedLimits": []
+}

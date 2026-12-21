@@ -1,0 +1,84 @@
+{
+  "documents": [
+    {
+      "summary": [
+        {
+          "_id": null,
+          "records": 192,
+          "badBatchID": 0,
+          "missingWarehouse": 4,
+          "invalidWarehouse": 0,
+          "missingSkuOrSupplier": 0,
+          "stringQuantity": 0,
+          "invalidQuantity": 0,
+          "nonDateRecords": 0,
+          "slashExpiry": 0,
+          "invalidDateOrder": 0,
+          "invalidPrice": 0,
+          "invalidCategory": 0,
+          "invalidStatus": 0,
+          "statusMismatchValidQuantity": 0,
+          "stockValueMismatch": 0,
+          "stockValueMismatchValidQuantity": 0
+        }
+      ],
+      "duplicateBatchIDs": [],
+      "quantityTypes": [
+        {
+          "_id": "int",
+          "batches": 192
+        }
+      ],
+      "expiryTypes": [
+        {
+          "_id": "date",
+          "batches": 192
+        }
+      ],
+      "status": [
+        {
+          "_id": "Available",
+          "batches": 159
+        },
+        {
+          "_id": "Expired",
+          "batches": 17
+        },
+        {
+          "_id": "Out of stock",
+          "batches": 16
+        }
+      ],
+      "category": [
+        {
+          "_id": "Capsules",
+          "batches": 48
+        },
+        {
+          "_id": "Liquids",
+          "batches": 48
+        },
+        {
+          "_id": "Tablets",
+          "batches": 48
+        },
+        {
+          "_id": "Topicals",
+          "batches": 48
+        }
+      ],
+      "skuConflicts": [],
+      "supplierConflicts": [],
+      "coverage": [
+        {
+          "minQty": 0,
+          "maxQty": 300,
+          "skus": 12,
+          "suppliers": 4
+        }
+      ]
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

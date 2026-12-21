@@ -1,0 +1,264 @@
+{
+  "documents": [
+    {
+      "_id": "Nigeria",
+      "lines": 1194,
+      "packs": 33967950,
+      "valueUSD": 350272104.87
+    },
+    {
+      "_id": "Zambia",
+      "lines": 683,
+      "packs": 28627539,
+      "valueUSD": 246988840.41
+    },
+    {
+      "_id": "Mozambique",
+      "lines": 631,
+      "packs": 19252134,
+      "valueUSD": 182024690.72
+    },
+    {
+      "_id": "Tanzania",
+      "lines": 519,
+      "packs": 12482994,
+      "valueUSD": 129459495.65
+    },
+    {
+      "_id": "Côte d'Ivoire",
+      "lines": 1083,
+      "packs": 11898572,
+      "valueUSD": 120884500.89
+    },
+    {
+      "_id": "South Africa",
+      "lines": 1406,
+      "packs": 22995781,
+      "valueUSD": 108670145.47
+    },
+    {
+      "_id": "Zimbabwe",
+      "lines": 538,
+      "packs": 17407714,
+      "valueUSD": 104439960.51
+    },
+    {
+      "_id": "Uganda",
+      "lines": 779,
+      "packs": 11914117,
+      "valueUSD": 96197336.16
+    },
+    {
+      "_id": "Rwanda",
+      "lines": 430,
+      "packs": 8855350,
+      "valueUSD": 71127583.08
+    },
+    {
+      "_id": "Vietnam",
+      "lines": 688,
+      "packs": 7104544,
+      "valueUSD": 56974405.86
+    },
+    {
+      "_id": "Haiti",
+      "lines": 655,
+      "packs": 5225980,
+      "valueUSD": 43502785.9
+    },
+    {
+      "_id": "Kenya",
+      "lines": 111,
+      "packs": 570631,
+      "valueUSD": 33931560.98
+    },
+    {
+      "_id": "Ethiopia",
+      "lines": 216,
+      "packs": 2559945,
+      "valueUSD": 19146998.67
+    },
+    {
+      "_id": "Cameroon",
+      "lines": 75,
+      "packs": 1790405,
+      "valueUSD": 14629170.19
+    },
+    {
+      "_id": "Ghana",
+      "lines": 58,
+      "packs": 1296566,
+      "valueUSD": 6453281.1
+    },
+    {
+      "_id": "Swaziland",
+      "lines": 35,
+      "packs": 515554,
+      "valueUSD": 6165993.85
+    },
+    {
+      "_id": "Namibia",
+      "lines": 95,
+      "packs": 613658,
+      "valueUSD": 5857023.86
+    },
+    {
+      "_id": "Malawi",
+      "lines": 14,
+      "packs": 501640,
+      "valueUSD": 5854456
+    },
+    {
+      "_id": "Congo, DRC",
+      "lines": 333,
+      "packs": 518546,
+      "valueUSD": 5772336.35
+    },
+    {
+      "_id": "Guyana",
+      "lines": 237,
+      "packs": 186104,
+      "valueUSD": 4251621.47
+    },
+    {
+      "_id": "Burundi",
+      "lines": 98,
+      "packs": 203212,
+      "valueUSD": 3351580.36
+    },
+    {
+      "_id": "Dominican Republic",
+      "lines": 52,
+      "packs": 188139,
+      "valueUSD": 3146476.79
+    },
+    {
+      "_id": "South Sudan",
+      "lines": 164,
+      "packs": 190183,
+      "valueUSD": 2133156.73
+    },
+    {
+      "_id": "Botswana",
+      "lines": 70,
+      "packs": 119532,
+      "valueUSD": 1632899.21
+    },
+    {
+      "_id": "Pakistan",
+      "lines": 15,
+      "packs": 18106,
+      "valueUSD": 1442540
+    },
+    {
+      "_id": "Benin",
+      "lines": 13,
+      "packs": 137349,
+      "valueUSD": 787725.48
+    },
+    {
+      "_id": "Guatemala",
+      "lines": 15,
+      "packs": 55467,
+      "valueUSD": 655249.12
+    },
+    {
+      "_id": "Sierra Leone",
+      "lines": 4,
+      "packs": 6400,
+      "valueUSD": 379550
+    },
+    {
+      "_id": "Sudan",
+      "lines": 46,
+      "packs": 5565,
+      "valueUSD": 299338.4
+    },
+    {
+      "_id": "Lesotho",
+      "lines": 4,
+      "packs": 4618,
+      "valueUSD": 253220
+    },
+    {
+      "_id": "Angola",
+      "lines": 7,
+      "packs": 3920,
+      "valueUSD": 198400
+    },
+    {
+      "_id": "Libya",
+      "lines": 8,
+      "packs": 27251,
+      "valueUSD": 164366.01
+    },
+    {
+      "_id": "Togo",
+      "lines": 3,
+      "packs": 13282,
+      "valueUSD": 153781.24
+    },
+    {
+      "_id": "Mali",
+      "lines": 17,
+      "packs": 1941,
+      "valueUSD": 146870
+    },
+    {
+      "_id": "Liberia",
+      "lines": 6,
+      "packs": 1455,
+      "valueUSD": 102840
+    },
+    {
+      "_id": "Kyrgyzstan",
+      "lines": 2,
+      "packs": 1000,
+      "valueUSD": 79000
+    },
+    {
+      "_id": "Kazakhstan",
+      "lines": 2,
+      "packs": 100,
+      "valueUSD": 35000
+    },
+    {
+      "_id": "Senegal",
+      "lines": 3,
+      "packs": 280,
+      "valueUSD": 8864
+    },
+    {
+      "_id": "Afghanistan",
+      "lines": 3,
+      "packs": 115,
+      "valueUSD": 4617.35
+    },
+    {
+      "_id": "Guinea",
+      "lines": 1,
+      "packs": 50,
+      "valueUSD": 3600
+    },
+    {
+      "_id": "Belize",
+      "lines": 1,
+      "packs": 300,
+      "valueUSD": 630
+    },
+    {
+      "_id": "Burkina Faso",
+      "lines": 2,
+      "packs": 165,
+      "valueUSD": 451.25
+    },
+    {
+      "_id": "Lebanon",
+      "lines": 8,
+      "packs": 936,
+      "valueUSD": 9.36
+    }
+  ],
+  "count": 43,
+  "appliedLimits": []
+}

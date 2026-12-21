@@ -1,0 +1,83 @@
+[
+  {
+    "$group": {
+      "_id": null,
+      "validDates": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$eq": [
+                    {
+                      "$type": "$delivery.actual"
+                    },
+                    "date"
+                  ]
+                },
+                {
+                  "$eq": [
+                    {
+                      "$type": "$delivery.scheduled"
+                    },
+                    "date"
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "early": {
+        "$sum": {
+          "$cond": [
+            {
+              "$lt": [
+                "$delivery.delayDays",
+                0
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "sameDay": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$delivery.delayDays",
+                0
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "late": {
+        "$sum": {
+          "$cond": [
+            {
+              "$gt": [
+                "$delivery.delayDays",
+                0
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "minDelay": {
+        "$min": "$delivery.delayDays"
+      },
+      "maxDelay": {
+        "$max": "$delivery.delayDays"
+      }
+    }
+  }
+]

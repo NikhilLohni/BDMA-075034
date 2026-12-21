@@ -1,0 +1,46 @@
+{
+  "documents": [
+    {
+      "_id": "Ocean",
+      "lines": 371,
+      "late": 65,
+      "lateValueUSD": 16767120.72,
+      "avgLateDays": 39.89,
+      "latePct": 17.52
+    },
+    {
+      "_id": "Truck",
+      "lines": 2830,
+      "late": 455,
+      "lateValueUSD": 142838225.95,
+      "avgLateDays": 17.59,
+      "latePct": 16.08
+    },
+    {
+      "_id": "Air Charter",
+      "lines": 650,
+      "late": 75,
+      "lateValueUSD": 30999965.8,
+      "avgLateDays": 12.79,
+      "latePct": 11.54
+    },
+    {
+      "_id": "Air",
+      "lines": 6113,
+      "late": 587,
+      "lateValueUSD": 67734055.65,
+      "avgLateDays": 23.3,
+      "latePct": 9.6
+    },
+    {
+      "_id": null,
+      "lines": 360,
+      "late": 4,
+      "lateValueUSD": 694902.82,
+      "avgLateDays": 27.75,
+      "latePct": 1.11
+    }
+  ],
+  "count": 5,
+  "appliedLimits": []
+}

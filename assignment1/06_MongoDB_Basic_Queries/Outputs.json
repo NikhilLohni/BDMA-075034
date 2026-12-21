@@ -1,0 +1,218 @@
+{
+  "documents": [
+    {
+      "Q01_total": [
+        {
+          "_id": null,
+          "batches": 192,
+          "packs": 18510,
+          "grossStockValue": 893800
+        }
+      ],
+      "Q02_status": [
+        {
+          "_id": "Available",
+          "batches": 159,
+          "packs": 16725,
+          "grossStockValue": 796600
+        },
+        {
+          "_id": "Expired",
+          "batches": 17,
+          "packs": 1785,
+          "grossStockValue": 97200
+        },
+        {
+          "_id": "Out of stock",
+          "batches": 16,
+          "packs": 0,
+          "grossStockValue": 0
+        }
+      ],
+      "Q03_category": [
+        {
+          "_id": "Capsules",
+          "batches": 48,
+          "packs": 5380,
+          "grossStockValue": 210100
+        },
+        {
+          "_id": "Liquids",
+          "batches": 48,
+          "packs": 4290,
+          "grossStockValue": 323405
+        },
+        {
+          "_id": "Tablets",
+          "batches": 48,
+          "packs": 4160,
+          "grossStockValue": 122150
+        },
+        {
+          "_id": "Topicals",
+          "batches": 48,
+          "packs": 4680,
+          "grossStockValue": 238145
+        }
+      ],
+      "Q04_warehouse": [
+        {
+          "_id": "Mumbai DC",
+          "batches": 71,
+          "packs": 5820,
+          "grossStockValue": 293035
+        },
+        {
+          "_id": "Pune DC",
+          "batches": 63,
+          "packs": 6190,
+          "grossStockValue": 272980
+        },
+        {
+          "_id": "Delhi DC",
+          "batches": 54,
+          "packs": 5775,
+          "grossStockValue": 294385
+        },
+        {
+          "_id": null,
+          "batches": 4,
+          "packs": 725,
+          "grossStockValue": 33400
+        }
+      ],
+      "Q05_expiryBands": [
+        {
+          "_id": "91+ days",
+          "batches": 135,
+          "packs": 13695,
+          "grossStockValue": 650015
+        },
+        {
+          "_id": "31-90 days",
+          "batches": 31,
+          "packs": 2650,
+          "grossStockValue": 124405
+        },
+        {
+          "_id": "Expired",
+          "batches": 17,
+          "packs": 1785,
+          "grossStockValue": 97200
+        },
+        {
+          "_id": "0-30 days",
+          "batches": 9,
+          "packs": 380,
+          "grossStockValue": 22180
+        }
+      ],
+      "Q06_nearExpiryStock": [
+        {
+          "_id": null,
+          "batches": 6,
+          "packs": 380,
+          "grossStockValue": 22180
+        }
+      ],
+      "Q07_expiredStock": [
+        {
+          "_id": null,
+          "batches": 17,
+          "packs": 1785,
+          "grossStockValue": 97200
+        }
+      ],
+      "Q08_earliestNonexpired": [
+        {
+          "batchId": "LOT0068",
+          "product": {
+            "sku": "PH008"
+          },
+          "inventory": {
+            "quantity": 10,
+            "daysToExpiry": {
+              "$numberLong": "0"
+            }
+          }
+        },
+        {
+          "batchId": "LOT0099",
+          "product": {
+            "sku": "PH003"
+          },
+          "inventory": {
+            "quantity": 200,
+            "daysToExpiry": {
+              "$numberLong": "4"
+            }
+          }
+        },
+        {
+          "batchId": "LOT0020",
+          "product": {
+            "sku": "PH008"
+          },
+          "inventory": {
+            "quantity": 10,
+            "daysToExpiry": {
+              "$numberLong": "8"
+            }
+          }
+        },
+        {
+          "batchId": "LOT0186",
+          "product": {
+            "sku": "PH006"
+          },
+          "inventory": {
+            "quantity": 75,
+            "daysToExpiry": {
+              "$numberLong": "13"
+            }
+          }
+        },
+        {
+          "batchId": "LOT0140",
+          "product": {
+            "sku": "PH008"
+          },
+          "inventory": {
+            "quantity": 10,
+            "daysToExpiry": {
+              "$numberLong": "22"
+            }
+          }
+        }
+      ],
+      "Q09_supplier": [
+        {
+          "_id": "SUP001",
+          "batches": 48,
+          "packs": 4160,
+          "grossStockValue": 122150
+        },
+        {
+          "_id": "SUP002",
+          "batches": 48,
+          "packs": 5380,
+          "grossStockValue": 210100
+        },
+        {
+          "_id": "SUP003",
+          "batches": 48,
+          "packs": 4290,
+          "grossStockValue": 323405
+        },
+        {
+          "_id": "SUP004",
+          "batches": 48,
+          "packs": 4680,
+          "grossStockValue": 238145
+        }
+      ]
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

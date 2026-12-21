@@ -1,0 +1,12 @@
+{
+  "documents": [
+    {
+      "_id": null,
+      "records": 192,
+      "missingOrMultiple": 0,
+      "unexpectedIdentityChange": 0
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

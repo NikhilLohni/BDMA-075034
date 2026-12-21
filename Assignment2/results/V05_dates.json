@@ -1,0 +1,19 @@
+{
+  "documents": [
+    {
+      "_id": null,
+      "validDates": 10324,
+      "early": 2814,
+      "sameDay": 6324,
+      "late": 1186,
+      "minDelay": {
+        "$numberLong": "-372"
+      },
+      "maxDelay": {
+        "$numberLong": "192"
+      }
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

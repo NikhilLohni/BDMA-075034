@@ -1,0 +1,154 @@
+{
+  "documents": [
+    {
+      "summary": [
+        {
+          "_id": null,
+          "records": 200,
+          "badBatchID": 0,
+          "missingWarehouse": 4,
+          "invalidWarehouse": 0,
+          "missingSkuOrSupplier": 0,
+          "stringQuantity": 8,
+          "invalidQuantity": 3,
+          "nonDateRecords": 200,
+          "slashExpiry": 6,
+          "invalidDateOrder": 0,
+          "invalidPrice": 0,
+          "invalidCategory": 7,
+          "invalidStatus": 5,
+          "statusMismatchValidQuantity": 0,
+          "stockValueMismatch": 9,
+          "stockValueMismatchValidQuantity": 6
+        }
+      ],
+      "duplicateBatchIDs": [
+        {
+          "_id": "LOT0051",
+          "n": 2,
+          "ids": [
+            51,
+            196
+          ],
+          "distinctPayloads": 1
+        },
+        {
+          "_id": "LOT0052",
+          "n": 2,
+          "ids": [
+            52,
+            197
+          ],
+          "distinctPayloads": 1
+        },
+        {
+          "_id": "LOT0053",
+          "n": 2,
+          "ids": [
+            53,
+            198
+          ],
+          "distinctPayloads": 1
+        },
+        {
+          "_id": "LOT0054",
+          "n": 2,
+          "ids": [
+            54,
+            199
+          ],
+          "distinctPayloads": 1
+        },
+        {
+          "_id": "LOT0055",
+          "n": 2,
+          "ids": [
+            55,
+            200
+          ],
+          "distinctPayloads": 1
+        }
+      ],
+      "quantityTypes": [
+        {
+          "_id": "int",
+          "batches": 192
+        },
+        {
+          "_id": "string",
+          "batches": 8
+        }
+      ],
+      "expiryTypes": [
+        {
+          "_id": "string",
+          "batches": 200
+        }
+      ],
+      "status": [
+        {
+          "_id": "Available",
+          "batches": 162
+        },
+        {
+          "_id": "Expired",
+          "batches": 17
+        },
+        {
+          "_id": "Out of stock",
+          "batches": 16
+        },
+        {
+          "_id": "available",
+          "batches": 5
+        }
+      ],
+      "category": [
+        {
+          "_id": "Capsules",
+          "batches": 49
+        },
+        {
+          "_id": "Liquids",
+          "batches": 49
+        },
+        {
+          "_id": "Tablets",
+          "batches": 48
+        },
+        {
+          "_id": "Topicals",
+          "batches": 47
+        },
+        {
+          "_id": "capsules",
+          "batches": 1
+        },
+        {
+          "_id": "liquids",
+          "batches": 2
+        },
+        {
+          "_id": "tablets",
+          "batches": 2
+        },
+        {
+          "_id": "topicals",
+          "batches": 2
+        }
+      ],
+      "skuConflicts": [],
+      "supplierConflicts": [],
+      "coverage": [
+        {
+          "minQty": -1,
+          "maxQty": 300,
+          "skus": 12,
+          "suppliers": 4
+        }
+      ]
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

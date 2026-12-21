@@ -1,0 +1,4602 @@
+[
+  {
+    "_id": 1,
+    "batchId": "LOT0001",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-08-10",
+      "expiryDate": "2027-03-06",
+      "quantity": "10",
+      "status": "Available",
+      "stockValue": 240
+    }
+  },
+  {
+    "_id": 2,
+    "batchId": "LOT0002",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-03-29",
+      "expiryDate": "2026-11-05",
+      "quantity": "25",
+      "status": "Expired",
+      "stockValue": 900
+    }
+  },
+  {
+    "_id": 3,
+    "batchId": "LOT0003",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-04-29",
+      "expiryDate": "2027-04-25",
+      "quantity": "10",
+      "status": "Available",
+      "stockValue": 680
+    }
+  },
+  {
+    "_id": 4,
+    "batchId": "LOT0004",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-29",
+      "expiryDate": "2027-04-17",
+      "quantity": "75",
+      "status": "Available",
+      "stockValue": 3375
+    }
+  },
+  {
+    "_id": 5,
+    "batchId": "LOT0005",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-09",
+      "expiryDate": "2027-05-11",
+      "quantity": "200",
+      "status": "Available",
+      "stockValue": 4000
+    }
+  },
+  {
+    "_id": 6,
+    "batchId": "LOT0006",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-01",
+      "expiryDate": "2027-06-06",
+      "quantity": "200",
+      "status": "Available",
+      "stockValue": 10800
+    }
+  },
+  {
+    "_id": 7,
+    "batchId": "LOT0007",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-03-03",
+      "expiryDate": "2027-09-30",
+      "quantity": "10",
+      "status": "Available",
+      "stockValue": 850
+    }
+  },
+  {
+    "_id": 8,
+    "batchId": "LOT0008",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-10",
+      "expiryDate": "2027-11-22",
+      "quantity": "75",
+      "status": "Available",
+      "stockValue": 4575
+    }
+  },
+  {
+    "_id": 9,
+    "batchId": "LOT0009",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-05-22",
+      "expiryDate": "2027/06/10",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2100
+    }
+  },
+  {
+    "_id": 10,
+    "batchId": "LOT0010",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-09-24",
+      "expiryDate": "2027/09/09",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 640
+    }
+  },
+  {
+    "_id": 11,
+    "batchId": "LOT0011",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-12",
+      "expiryDate": "2027/08/21",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 3600
+    }
+  },
+  {
+    "_id": 12,
+    "batchId": "LOT0012",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-03-24",
+      "expiryDate": "2027/05/27",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 960
+    }
+  },
+  {
+    "_id": 13,
+    "batchId": "LOT0013",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-18",
+      "expiryDate": "2027/04/15",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 240
+    }
+  },
+  {
+    "_id": 14,
+    "batchId": "LOT0014",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-25",
+      "expiryDate": "2027/06/19",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 7200
+    }
+  },
+  {
+    "_id": 15,
+    "batchId": "LOT0015",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-19",
+      "expiryDate": "2026-11-29",
+      "quantity": 200,
+      "status": "Expired",
+      "stockValue": 13600
+    }
+  },
+  {
+    "_id": 16,
+    "batchId": "LOT0016",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-07-23",
+      "expiryDate": "2027-02-06",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 9000
+    }
+  },
+  {
+    "_id": 17,
+    "batchId": "LOT0017",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-30",
+      "expiryDate": "2027-07-30",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 400
+    }
+  },
+  {
+    "_id": 18,
+    "batchId": "LOT0018",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-06",
+      "expiryDate": "2027-02-24",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 19,
+    "batchId": "LOT0019",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-13",
+      "expiryDate": "2027-02-28",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 1700
+    }
+  },
+  {
+    "_id": 20,
+    "batchId": "LOT0020",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-18",
+      "expiryDate": "2026-12-08",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 610
+    }
+  },
+  {
+    "_id": 21,
+    "batchId": "LOT0021",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-01",
+      "expiryDate": "2027-02-18",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 8400
+    }
+  },
+  {
+    "_id": 22,
+    "batchId": "LOT0022",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-08",
+      "expiryDate": "2027-03-24",
+      "quantity": 150,
+      "status": "available",
+      "stockValue": 4800
+    }
+  },
+  {
+    "_id": 23,
+    "batchId": "LOT0023",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-02-27",
+      "expiryDate": "2027-11-17",
+      "quantity": 10,
+      "status": "available",
+      "stockValue": 720
+    }
+  },
+  {
+    "_id": 24,
+    "batchId": "LOT0024",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-04",
+      "expiryDate": "2027-03-29",
+      "quantity": 10,
+      "status": "available",
+      "stockValue": 480
+    }
+  },
+  {
+    "_id": 25,
+    "batchId": "LOT0025",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-02-25",
+      "expiryDate": "2027-12-03",
+      "quantity": 25,
+      "status": "available",
+      "stockValue": 600
+    }
+  },
+  {
+    "_id": 26,
+    "batchId": "LOT0026",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-30",
+      "expiryDate": "2027-10-05",
+      "quantity": 75,
+      "status": "available",
+      "stockValue": 2700
+    }
+  },
+  {
+    "_id": 27,
+    "batchId": "LOT0027",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": null,
+      "receivedDate": "2026-03-06",
+      "expiryDate": "2027-01-28",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 1700
+    }
+  },
+  {
+    "_id": 28,
+    "batchId": "LOT0028",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": null,
+      "receivedDate": "2026-08-18",
+      "expiryDate": "2027-02-28",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 13500
+    }
+  },
+  {
+    "_id": 29,
+    "batchId": "LOT0029",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": null,
+      "receivedDate": "2026-06-09",
+      "expiryDate": "2026-11-25",
+      "quantity": 100,
+      "status": "Expired",
+      "stockValue": 2000
+    }
+  },
+  {
+    "_id": 30,
+    "batchId": "LOT0030",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": null,
+      "receivedDate": "2026-05-09",
+      "expiryDate": "2026-11-08",
+      "quantity": 300,
+      "status": "Expired",
+      "stockValue": 16200
+    }
+  },
+  {
+    "_id": 31,
+    "batchId": "LOT0031",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-07-22",
+      "expiryDate": "2027-05-23",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 2225
+    }
+  },
+  {
+    "_id": 32,
+    "batchId": "LOT0032",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-05",
+      "expiryDate": "2027-06-18",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 12300
+    }
+  },
+  {
+    "_id": 33,
+    "batchId": "LOT0033",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-05-20",
+      "expiryDate": "2027-08-06",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 8500
+    }
+  },
+  {
+    "_id": 34,
+    "batchId": "LOT0034",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-03-31",
+      "expiryDate": "2027-10-26",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 420
+    }
+  },
+  {
+    "_id": 35,
+    "batchId": "LOT0035",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-11",
+      "expiryDate": "2027-12-01",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 10900
+    }
+  },
+  {
+    "_id": 36,
+    "batchId": "LOT0036",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-05-13",
+      "expiryDate": "2027-11-09",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 7300
+    }
+  },
+  {
+    "_id": 37,
+    "batchId": "LOT0037",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-05-22",
+      "expiryDate": "2027-07-26",
+      "quantity": -1,
+      "status": "Available",
+      "stockValue": 7200
+    }
+  },
+  {
+    "_id": 38,
+    "batchId": "LOT0038",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-07-18",
+      "expiryDate": "2027-09-28",
+      "quantity": -1,
+      "status": "Available",
+      "stockValue": 3600
+    }
+  },
+  {
+    "_id": 39,
+    "batchId": "LOT0039",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-05-04",
+      "expiryDate": "2027-01-07",
+      "quantity": -1,
+      "status": "Available",
+      "stockValue": 5100
+    }
+  },
+  {
+    "_id": 40,
+    "batchId": "LOT0040",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-18",
+      "expiryDate": "2027-08-14",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 41,
+    "batchId": "LOT0041",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-03-23",
+      "expiryDate": "2027-10-16",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 3000
+    }
+  },
+  {
+    "_id": 42,
+    "batchId": "LOT0042",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-23",
+      "expiryDate": "2026-11-14",
+      "quantity": 20,
+      "status": "Expired",
+      "stockValue": 1080
+    }
+  },
+  {
+    "_id": 43,
+    "batchId": "LOT0043",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-28",
+      "expiryDate": "2027-05-06",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 4250
+    }
+  },
+  {
+    "_id": 44,
+    "batchId": "LOT0044",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-19",
+      "expiryDate": "2027-04-21",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 9150
+    }
+  },
+  {
+    "_id": 45,
+    "batchId": "LOT0045",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-04-17",
+      "expiryDate": "2027-10-18",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 3150
+    }
+  },
+  {
+    "_id": 46,
+    "batchId": "LOT0046",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-04-26",
+      "expiryDate": "2027-01-17",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 6400
+    }
+  },
+  {
+    "_id": 47,
+    "batchId": "LOT0047",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-02-19",
+      "expiryDate": "2027-08-28",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 720
+    }
+  },
+  {
+    "_id": 48,
+    "batchId": "LOT0048",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-28",
+      "expiryDate": "2027-03-02",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 9600
+    }
+  },
+  {
+    "_id": 49,
+    "batchId": "LOT0049",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-10",
+      "expiryDate": "2027-05-20",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 480
+    }
+  },
+  {
+    "_id": 50,
+    "batchId": "LOT0050",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-04",
+      "expiryDate": "2027-12-01",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 51,
+    "batchId": "LOT0051",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-19",
+      "expiryDate": "2027-11-04",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 5100
+    }
+  },
+  {
+    "_id": 52,
+    "batchId": "LOT0052",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-08-25",
+      "expiryDate": "2027-10-13",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 6750
+    }
+  },
+  {
+    "_id": 53,
+    "batchId": "LOT0053",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-28",
+      "expiryDate": "2027-03-25",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 4000
+    }
+  },
+  {
+    "_id": 54,
+    "batchId": "LOT0054",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-15",
+      "expiryDate": "2027-07-26",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 1350
+    }
+  },
+  {
+    "_id": 55,
+    "batchId": "LOT0055",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-31",
+      "expiryDate": "2027-05-04",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 4250
+    }
+  },
+  {
+    "_id": 56,
+    "batchId": "LOT0056",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-03-28",
+      "expiryDate": "2027-05-15",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 610
+    }
+  },
+  {
+    "_id": 57,
+    "batchId": "LOT0057",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-02-14",
+      "expiryDate": "2027-04-29",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2100
+    }
+  },
+  {
+    "_id": 58,
+    "batchId": "LOT0058",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-09-05",
+      "expiryDate": "2027-07-08",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 1600
+    }
+  },
+  {
+    "_id": 59,
+    "batchId": "LOT0059",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-08-25",
+      "expiryDate": "2026-11-02",
+      "quantity": 20,
+      "status": "Expired",
+      "stockValue": 1440
+    }
+  },
+  {
+    "_id": 60,
+    "batchId": "LOT0060",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-15",
+      "expiryDate": "2027-11-21",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 7200
+    }
+  },
+  {
+    "_id": 61,
+    "batchId": "LOT0061",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-08-25",
+      "expiryDate": "2027-08-01",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 4800
+    }
+  },
+  {
+    "_id": 62,
+    "batchId": "LOT0062",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-07-29",
+      "expiryDate": "2027-11-12",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 5400
+    }
+  },
+  {
+    "_id": 63,
+    "batchId": "LOT0063",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-22",
+      "expiryDate": "2027-10-27",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 64,
+    "batchId": "LOT0064",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-17",
+      "expiryDate": "2026-11-22",
+      "quantity": 75,
+      "status": "Expired",
+      "stockValue": 3375
+    }
+  },
+  {
+    "_id": 65,
+    "batchId": "LOT0065",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-06",
+      "expiryDate": "2027-05-11",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 4000
+    }
+  },
+  {
+    "_id": 66,
+    "batchId": "LOT0066",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-17",
+      "expiryDate": "2027-11-18",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2700
+    }
+  },
+  {
+    "_id": 67,
+    "batchId": "LOT0067",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-03-05",
+      "expiryDate": "2027-09-02",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 17000
+    }
+  },
+  {
+    "_id": 68,
+    "batchId": "LOT0068",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-25",
+      "expiryDate": "2026-11-30",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 610
+    }
+  },
+  {
+    "_id": 69,
+    "batchId": "LOT0069",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-07",
+      "expiryDate": "2027-02-28",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 840
+    }
+  },
+  {
+    "_id": 70,
+    "batchId": "LOT0070",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-15",
+      "expiryDate": "2027-10-02",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 4800
+    }
+  },
+  {
+    "_id": 71,
+    "batchId": "LOT0071",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-31",
+      "expiryDate": "2026-11-22",
+      "quantity": 25,
+      "status": "Expired",
+      "stockValue": 1800
+    }
+  },
+  {
+    "_id": 72,
+    "batchId": "LOT0072",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-03-11",
+      "expiryDate": "2027-04-23",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 3600
+    }
+  },
+  {
+    "_id": 73,
+    "batchId": "LOT0073",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-07",
+      "expiryDate": "2027-02-02",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 1800
+    }
+  },
+  {
+    "_id": 74,
+    "batchId": "LOT0074",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-10",
+      "expiryDate": "2026-12-24",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 2700
+    }
+  },
+  {
+    "_id": 75,
+    "batchId": "LOT0075",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-03-20",
+      "expiryDate": "2027-07-11",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 6800
+    }
+  },
+  {
+    "_id": 76,
+    "batchId": "LOT0076",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-29",
+      "expiryDate": "2027-01-21",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2250
+    }
+  },
+  {
+    "_id": 77,
+    "batchId": "LOT0077",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-27",
+      "expiryDate": "2027-06-09",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 200
+    }
+  },
+  {
+    "_id": 78,
+    "batchId": "LOT0078",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-03",
+      "expiryDate": "2027-03-16",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2700
+    }
+  },
+  {
+    "_id": 79,
+    "batchId": "LOT0079",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-06",
+      "expiryDate": "2027-03-03",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 80,
+    "batchId": "LOT0080",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-03",
+      "expiryDate": "2027-08-05",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 9150
+    }
+  },
+  {
+    "_id": 81,
+    "batchId": "LOT0081",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-10",
+      "expiryDate": "2027-02-12",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 1050
+    }
+  },
+  {
+    "_id": 82,
+    "batchId": "LOT0082",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-14",
+      "expiryDate": "2027-05-01",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 640
+    }
+  },
+  {
+    "_id": 83,
+    "batchId": "LOT0083",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-18",
+      "expiryDate": "2027-04-21",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 720
+    }
+  },
+  {
+    "_id": 84,
+    "batchId": "LOT0084",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-01",
+      "expiryDate": "2027-12-02",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 14400
+    }
+  },
+  {
+    "_id": 85,
+    "batchId": "LOT0085",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-03-14",
+      "expiryDate": "2027-07-29",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 480
+    }
+  },
+  {
+    "_id": 86,
+    "batchId": "LOT0086",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-08-30",
+      "expiryDate": "2027-06-09",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 360
+    }
+  },
+  {
+    "_id": 87,
+    "batchId": "LOT0087",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-16",
+      "expiryDate": "2027-04-20",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 20400
+    }
+  },
+  {
+    "_id": 88,
+    "batchId": "LOT0088",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-04",
+      "expiryDate": "2027-06-06",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 9000
+    }
+  },
+  {
+    "_id": 89,
+    "batchId": "LOT0089",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-08-02",
+      "expiryDate": "2027-11-30",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 1000
+    }
+  },
+  {
+    "_id": 90,
+    "batchId": "LOT0090",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-03-01",
+      "expiryDate": "2027-03-18",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 91,
+    "batchId": "LOT0091",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-04-03",
+      "expiryDate": "2027-04-01",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 8500
+    }
+  },
+  {
+    "_id": 92,
+    "batchId": "LOT0092",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-04-25",
+      "expiryDate": "2027-08-12",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 9150
+    }
+  },
+  {
+    "_id": 93,
+    "batchId": "LOT0093",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-07",
+      "expiryDate": "2027-09-17",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 12600
+    }
+  },
+  {
+    "_id": 94,
+    "batchId": "LOT0094",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-27",
+      "expiryDate": "2027-08-20",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 4800
+    }
+  },
+  {
+    "_id": 95,
+    "batchId": "LOT0095",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-21",
+      "expiryDate": "2027-06-19",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 7200
+    }
+  },
+  {
+    "_id": 96,
+    "batchId": "LOT0096",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-30",
+      "expiryDate": "2027-03-14",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 1200
+    }
+  },
+  {
+    "_id": 97,
+    "batchId": "LOT0097",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-28",
+      "expiryDate": "2027-08-20",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 4800
+    }
+  },
+  {
+    "_id": 98,
+    "batchId": "LOT0098",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-20",
+      "expiryDate": "2027-04-01",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 7200
+    }
+  },
+  {
+    "_id": 99,
+    "batchId": "LOT0099",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-31",
+      "expiryDate": "2026-12-04",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 13600
+    }
+  },
+  {
+    "_id": 100,
+    "batchId": "LOT0100",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-06",
+      "expiryDate": "2027-02-25",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 3375
+    }
+  },
+  {
+    "_id": 101,
+    "batchId": "LOT0101",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-03-29",
+      "expiryDate": "2027-11-12",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 200
+    }
+  },
+  {
+    "_id": 102,
+    "batchId": "LOT0102",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-19",
+      "expiryDate": "2027-02-17",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 540
+    }
+  },
+  {
+    "_id": 103,
+    "batchId": "LOT0103",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-06-25",
+      "expiryDate": "2027-03-03",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 850
+    }
+  },
+  {
+    "_id": 104,
+    "batchId": "LOT0104",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-13",
+      "expiryDate": "2026-11-24",
+      "quantity": 100,
+      "status": "Expired",
+      "stockValue": 6100
+    }
+  },
+  {
+    "_id": 105,
+    "batchId": "LOT0105",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-09-04",
+      "expiryDate": "2027-08-12",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 8400
+    }
+  },
+  {
+    "_id": 106,
+    "batchId": "LOT0106",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-08",
+      "expiryDate": "2027-02-18",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 3200
+    }
+  },
+  {
+    "_id": 107,
+    "batchId": "LOT0107",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-02-05",
+      "expiryDate": "2027-06-06",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 3600
+    }
+  },
+  {
+    "_id": 108,
+    "batchId": "LOT0108",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-22",
+      "expiryDate": "2027-02-24",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 1200
+    }
+  },
+  {
+    "_id": 109,
+    "batchId": "LOT0109",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-18",
+      "expiryDate": "2026-11-01",
+      "quantity": 20,
+      "status": "Expired",
+      "stockValue": 480
+    }
+  },
+  {
+    "_id": 110,
+    "batchId": "LOT0110",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-22",
+      "expiryDate": "2027-08-09",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 7200
+    }
+  },
+  {
+    "_id": 111,
+    "batchId": "LOT0111",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-15",
+      "expiryDate": "2027-06-13",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 1360
+    }
+  },
+  {
+    "_id": 112,
+    "batchId": "LOT0112",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-06",
+      "expiryDate": "2027-03-21",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 4500
+    }
+  },
+  {
+    "_id": 113,
+    "batchId": "LOT0113",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-30",
+      "expiryDate": "2026-11-10",
+      "quantity": 75,
+      "status": "Expired",
+      "stockValue": 1500
+    }
+  },
+  {
+    "_id": 114,
+    "batchId": "LOT0114",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-09-05",
+      "expiryDate": "2027-10-20",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2700
+    }
+  },
+  {
+    "_id": 115,
+    "batchId": "LOT0115",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-08",
+      "expiryDate": "2026-12-28",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 116,
+    "batchId": "LOT0116",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-08-30",
+      "expiryDate": "2027-10-31",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 4575
+    }
+  },
+  {
+    "_id": 117,
+    "batchId": "LOT0117",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-14",
+      "expiryDate": "2027-09-11",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2100
+    }
+  },
+  {
+    "_id": 118,
+    "batchId": "LOT0118",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-20",
+      "expiryDate": "2027-08-10",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 800
+    }
+  },
+  {
+    "_id": 119,
+    "batchId": "LOT0119",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-11",
+      "expiryDate": "2027-07-27",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 720
+    }
+  },
+  {
+    "_id": 120,
+    "batchId": "LOT0120",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-20",
+      "expiryDate": "2027-05-11",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 7200
+    }
+  },
+  {
+    "_id": 121,
+    "batchId": "LOT0121",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-04-20",
+      "expiryDate": "2027-07-26",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 1200
+    }
+  },
+  {
+    "_id": 122,
+    "batchId": "LOT0122",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-05-05",
+      "expiryDate": "2027-01-19",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 3600
+    }
+  },
+  {
+    "_id": 123,
+    "batchId": "LOT0123",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-03-24",
+      "expiryDate": "2027-07-24",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 5100
+    }
+  },
+  {
+    "_id": 124,
+    "batchId": "LOT0124",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-09-12",
+      "expiryDate": "2027-12-03",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 4500
+    }
+  },
+  {
+    "_id": 125,
+    "batchId": "LOT0125",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-12",
+      "expiryDate": "2027-11-28",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 500
+    }
+  },
+  {
+    "_id": 126,
+    "batchId": "LOT0126",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-02",
+      "expiryDate": "2026-12-07",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 127,
+    "batchId": "LOT0127",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-23",
+      "expiryDate": "2027-03-25",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 17000
+    }
+  },
+  {
+    "_id": 128,
+    "batchId": "LOT0128",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-03",
+      "expiryDate": "2027-03-24",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 1220
+    }
+  },
+  {
+    "_id": 129,
+    "batchId": "LOT0129",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-06-26",
+      "expiryDate": "2027-05-30",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 8400
+    }
+  },
+  {
+    "_id": 130,
+    "batchId": "LOT0130",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-03",
+      "expiryDate": "2027-03-26",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 6400
+    }
+  },
+  {
+    "_id": 131,
+    "batchId": "LOT0131",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-10-01",
+      "expiryDate": "2027-02-17",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 14400
+    }
+  },
+  {
+    "_id": 132,
+    "batchId": "LOT0132",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-03-13",
+      "expiryDate": "2026-11-10",
+      "quantity": 200,
+      "status": "Expired",
+      "stockValue": 9600
+    }
+  },
+  {
+    "_id": 133,
+    "batchId": "LOT0133",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-18",
+      "expiryDate": "2027-01-04",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 134,
+    "batchId": "LOT0134",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-25",
+      "expiryDate": "2027-09-25",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 7200
+    }
+  },
+  {
+    "_id": 135,
+    "batchId": "LOT0135",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-12",
+      "expiryDate": "2027-08-26",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 5100
+    }
+  },
+  {
+    "_id": 136,
+    "batchId": "LOT0136",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-29",
+      "expiryDate": "2027-06-06",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 1125
+    }
+  },
+  {
+    "_id": 137,
+    "batchId": "LOT0137",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-17",
+      "expiryDate": "2027-03-28",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 1000
+    }
+  },
+  {
+    "_id": 138,
+    "batchId": "LOT0138",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-08-17",
+      "expiryDate": "2027-07-18",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 1080
+    }
+  },
+  {
+    "_id": 139,
+    "batchId": "LOT0139",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-19",
+      "expiryDate": "2027-05-31",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 17000
+    }
+  },
+  {
+    "_id": 140,
+    "batchId": "LOT0140",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-24",
+      "expiryDate": "2026-12-22",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 610
+    }
+  },
+  {
+    "_id": 141,
+    "batchId": "LOT0141",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-06-16",
+      "expiryDate": "2027-09-18",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2100
+    }
+  },
+  {
+    "_id": 142,
+    "batchId": "LOT0142",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-12",
+      "expiryDate": "2027-11-30",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 9600
+    }
+  },
+  {
+    "_id": 143,
+    "batchId": "LOT0143",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-02-06",
+      "expiryDate": "2027-03-13",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 3600
+    }
+  },
+  {
+    "_id": 144,
+    "batchId": "LOT0144",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-06-03",
+      "expiryDate": "2027-01-30",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 145,
+    "batchId": "LOT0145",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-14",
+      "expiryDate": "2027-10-13",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 2400
+    }
+  },
+  {
+    "_id": 146,
+    "batchId": "LOT0146",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-08-12",
+      "expiryDate": "2027-05-08",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 10800
+    }
+  },
+  {
+    "_id": 147,
+    "batchId": "LOT0147",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-14",
+      "expiryDate": "2027-04-03",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 5100
+    }
+  },
+  {
+    "_id": 148,
+    "batchId": "LOT0148",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-27",
+      "expiryDate": "2026-11-28",
+      "quantity": 25,
+      "status": "Expired",
+      "stockValue": 1125
+    }
+  },
+  {
+    "_id": 149,
+    "batchId": "LOT0149",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-30",
+      "expiryDate": "2027-02-14",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 6000
+    }
+  },
+  {
+    "_id": 150,
+    "batchId": "LOT0150",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-18",
+      "expiryDate": "2027-09-26",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 16200
+    }
+  },
+  {
+    "_id": 151,
+    "batchId": "LOT0151",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-09-09",
+      "expiryDate": "2026-11-05",
+      "quantity": 300,
+      "status": "Expired",
+      "stockValue": 25500
+    }
+  },
+  {
+    "_id": 152,
+    "batchId": "LOT0152",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-17",
+      "expiryDate": "2027-02-06",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 12200
+    }
+  },
+  {
+    "_id": 153,
+    "batchId": "LOT0153",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-08-30",
+      "expiryDate": "2027-06-17",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 840
+    }
+  },
+  {
+    "_id": 154,
+    "batchId": "LOT0154",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-07-20",
+      "expiryDate": "2027-04-05",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 9600
+    }
+  },
+  {
+    "_id": 155,
+    "batchId": "LOT0155",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-21",
+      "expiryDate": "2027-01-11",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 720
+    }
+  },
+  {
+    "_id": 156,
+    "batchId": "LOT0156",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-02-14",
+      "expiryDate": "2027-02-09",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 2400
+    }
+  },
+  {
+    "_id": 157,
+    "batchId": "LOT0157",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-10",
+      "expiryDate": "2027-09-14",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 600
+    }
+  },
+  {
+    "_id": 158,
+    "batchId": "LOT0158",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-05-09",
+      "expiryDate": "2027-08-14",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 1800
+    }
+  },
+  {
+    "_id": 159,
+    "batchId": "LOT0159",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-27",
+      "expiryDate": "2026-11-29",
+      "quantity": 25,
+      "status": "Expired",
+      "stockValue": 1700
+    }
+  },
+  {
+    "_id": 160,
+    "batchId": "LOT0160",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-06-06",
+      "expiryDate": "2026-11-29",
+      "quantity": 200,
+      "status": "Expired",
+      "stockValue": 9000
+    }
+  },
+  {
+    "_id": 161,
+    "batchId": "LOT0161",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-26",
+      "expiryDate": "2027-11-08",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 3000
+    }
+  },
+  {
+    "_id": 162,
+    "batchId": "LOT0162",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-01",
+      "expiryDate": "2026-12-12",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 163,
+    "batchId": "LOT0163",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-08",
+      "expiryDate": "2027-07-17",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 25500
+    }
+  },
+  {
+    "_id": 164,
+    "batchId": "LOT0164",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-08-09",
+      "expiryDate": "2027-08-17",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 6100
+    }
+  },
+  {
+    "_id": 165,
+    "batchId": "LOT0165",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-02-06",
+      "expiryDate": "2027-06-03",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 1050
+    }
+  },
+  {
+    "_id": 166,
+    "batchId": "LOT0166",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-04-09",
+      "expiryDate": "2027-01-11",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 167,
+    "batchId": "LOT0167",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-03-21",
+      "expiryDate": "2027-01-17",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 1440
+    }
+  },
+  {
+    "_id": 168,
+    "batchId": "LOT0168",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-08-21",
+      "expiryDate": "2027-09-28",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 169,
+    "batchId": "LOT0169",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-08",
+      "expiryDate": "2027-02-22",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 600
+    }
+  },
+  {
+    "_id": 170,
+    "batchId": "LOT0170",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-07",
+      "expiryDate": "2027-04-30",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 5400
+    }
+  },
+  {
+    "_id": 171,
+    "batchId": "LOT0171",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-25",
+      "expiryDate": "2027-10-29",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 20400
+    }
+  },
+  {
+    "_id": 172,
+    "batchId": "LOT0172",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-04",
+      "expiryDate": "2027-01-07",
+      "quantity": 100,
+      "status": "Available",
+      "stockValue": 4500
+    }
+  },
+  {
+    "_id": 173,
+    "batchId": "LOT0173",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-21",
+      "expiryDate": "2027-05-29",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 174,
+    "batchId": "LOT0174",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-07-05",
+      "expiryDate": "2027-10-17",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 10800
+    }
+  },
+  {
+    "_id": 175,
+    "batchId": "LOT0175",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-10",
+      "expiryDate": "2027-04-25",
+      "quantity": 10,
+      "status": "Available",
+      "stockValue": 850
+    }
+  },
+  {
+    "_id": 176,
+    "batchId": "LOT0176",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-07-23",
+      "expiryDate": "2027-02-14",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 177,
+    "batchId": "LOT0177",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-02-10",
+      "expiryDate": "2027-10-09",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 3150
+    }
+  },
+  {
+    "_id": 178,
+    "batchId": "LOT0178",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-03-01",
+      "expiryDate": "2027-04-15",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 1600
+    }
+  },
+  {
+    "_id": 179,
+    "batchId": "LOT0179",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-05-10",
+      "expiryDate": "2027-05-08",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 10800
+    }
+  },
+  {
+    "_id": 180,
+    "batchId": "LOT0180",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-08-14",
+      "expiryDate": "2027-11-03",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 960
+    }
+  },
+  {
+    "_id": 181,
+    "batchId": "LOT0181",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-28",
+      "expiryDate": "2027-07-30",
+      "quantity": 0,
+      "status": "Out of stock",
+      "stockValue": 0
+    }
+  },
+  {
+    "_id": 182,
+    "batchId": "LOT0182",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-15",
+      "expiryDate": "2027-06-29",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 10800
+    }
+  },
+  {
+    "_id": 183,
+    "batchId": "LOT0183",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-09-15",
+      "expiryDate": "2027-02-16",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 10200
+    }
+  },
+  {
+    "_id": 184,
+    "batchId": "LOT0184",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-02-22",
+      "expiryDate": "2027-09-10",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 6750
+    }
+  },
+  {
+    "_id": 185,
+    "batchId": "LOT0185",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-08",
+      "expiryDate": "2027-09-02",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 3000
+    }
+  },
+  {
+    "_id": 186,
+    "batchId": "LOT0186",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-02-15",
+      "expiryDate": "2026-12-13",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 4050
+    }
+  },
+  {
+    "_id": 187,
+    "batchId": "LOT0187",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-01",
+      "expiryDate": "2027-02-07",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 12750
+    }
+  },
+  {
+    "_id": 188,
+    "batchId": "LOT0188",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH008",
+      "name": "Fictional Gel H",
+      "category": "Topicals",
+      "unitCost": 61
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-05-22",
+      "expiryDate": "2027-11-10",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 12200
+    }
+  },
+  {
+    "_id": 189,
+    "batchId": "LOT0189",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH009",
+      "name": "Fictional Tablet I",
+      "category": "Tablets",
+      "unitCost": 42
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-04-30",
+      "expiryDate": "2027-09-22",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 3150
+    }
+  },
+  {
+    "_id": 190,
+    "batchId": "LOT0190",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH010",
+      "name": "Fictional Capsule J",
+      "category": "Capsules",
+      "unitCost": 32
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-08-16",
+      "expiryDate": "2027-02-28",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 640
+    }
+  },
+  {
+    "_id": 191,
+    "batchId": "LOT0191",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH011",
+      "name": "Fictional Oral Liquid K",
+      "category": "Liquids",
+      "unitCost": 72
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-26",
+      "expiryDate": "2027-06-02",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 10800
+    }
+  },
+  {
+    "_id": 192,
+    "batchId": "LOT0192",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH012",
+      "name": "Fictional Ointment L",
+      "category": "Topicals",
+      "unitCost": 48
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-06-29",
+      "expiryDate": "2027-04-18",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 960
+    }
+  },
+  {
+    "_id": 193,
+    "batchId": "LOT0193",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH001",
+      "name": "Fictional Tablet A",
+      "category": "Tablets",
+      "unitCost": 24
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-04-29",
+      "expiryDate": "2026-11-08",
+      "quantity": 75,
+      "status": "Expired",
+      "stockValue": 1800
+    }
+  },
+  {
+    "_id": 194,
+    "batchId": "LOT0194",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH002",
+      "name": "Fictional Capsule B",
+      "category": "Capsules",
+      "unitCost": 36
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Delhi DC",
+      "receivedDate": "2026-08-05",
+      "expiryDate": "2027-09-16",
+      "quantity": 300,
+      "status": "Available",
+      "stockValue": 10800
+    }
+  },
+  {
+    "_id": 195,
+    "batchId": "LOT0195",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-09-11",
+      "expiryDate": "2027-05-30",
+      "quantity": 20,
+      "status": "Available",
+      "stockValue": 1360
+    }
+  },
+  {
+    "_id": 196,
+    "batchId": "LOT0051",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH003",
+      "name": "Fictional Oral Liquid C",
+      "category": "Liquids",
+      "unitCost": 68
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-07-19",
+      "expiryDate": "2027-11-04",
+      "quantity": 75,
+      "status": "Available",
+      "stockValue": 5100
+    }
+  },
+  {
+    "_id": 197,
+    "batchId": "LOT0052",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH004",
+      "name": "Fictional Cream D",
+      "category": "Topicals",
+      "unitCost": 45
+    },
+    "supplier": {
+      "supplierId": "SUP004",
+      "name": "Synthetic Supplier D"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-08-25",
+      "expiryDate": "2027-10-13",
+      "quantity": 150,
+      "status": "Available",
+      "stockValue": 6750
+    }
+  },
+  {
+    "_id": 198,
+    "batchId": "LOT0053",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH005",
+      "name": "Fictional Tablet E",
+      "category": "Tablets",
+      "unitCost": 20
+    },
+    "supplier": {
+      "supplierId": "SUP001",
+      "name": "Synthetic Supplier A"
+    },
+    "inventory": {
+      "warehouse": "Pune DC",
+      "receivedDate": "2026-05-28",
+      "expiryDate": "2027-03-25",
+      "quantity": 200,
+      "status": "Available",
+      "stockValue": 4000
+    }
+  },
+  {
+    "_id": 199,
+    "batchId": "LOT0054",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH006",
+      "name": "Fictional Capsule F",
+      "category": "Capsules",
+      "unitCost": 54
+    },
+    "supplier": {
+      "supplierId": "SUP002",
+      "name": "Synthetic Supplier B"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-06-15",
+      "expiryDate": "2027-07-26",
+      "quantity": 25,
+      "status": "Available",
+      "stockValue": 1350
+    }
+  },
+  {
+    "_id": 200,
+    "batchId": "LOT0055",
+    "snapshotDate": "2026-11-30",
+    "product": {
+      "sku": "PH007",
+      "name": "Fictional Oral Liquid G",
+      "category": "Liquids",
+      "unitCost": 85
+    },
+    "supplier": {
+      "supplierId": "SUP003",
+      "name": "Synthetic Supplier C"
+    },
+    "inventory": {
+      "warehouse": "Mumbai DC",
+      "receivedDate": "2026-07-31",
+      "expiryDate": "2027-05-04",
+      "quantity": 50,
+      "status": "Available",
+      "stockValue": 4250
+    }
+  }
+]

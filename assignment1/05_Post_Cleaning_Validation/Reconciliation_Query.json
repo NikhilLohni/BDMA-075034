@@ -1,0 +1,180 @@
+[
+  {
+    "$lookup": {
+      "from": "batches_raw",
+      "localField": "_id",
+      "foreignField": "_id",
+      "as": "source"
+    }
+  },
+  {
+    "$set": {
+      "s": {
+        "$arrayElemAt": [
+          "$source",
+          0
+        ]
+      },
+      "n": {
+        "$size": "$source"
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": null,
+      "records": {
+        "$sum": 1
+      },
+      "missingOrMultiple": {
+        "$sum": {
+          "$cond": [
+            {
+              "$ne": [
+                "$n",
+                1
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "unexpectedIdentityChange": {
+        "$sum": {
+          "$cond": [
+            {
+              "$or": [
+                {
+                  "$ne": [
+                    "$batchId",
+                    "$s.batchId"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$product.sku",
+                    "$s.product.sku"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$product.name",
+                    "$s.product.name"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$product.unitCost",
+                    "$s.product.unitCost"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$supplier",
+                    "$s.supplier"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$inventory.warehouse",
+                    "$s.inventory.warehouse"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$inventory.quantity",
+                    {
+                      "$convert": {
+                        "input": "$s.inventory.quantity",
+                        "to": "int",
+                        "onError": null,
+                        "onNull": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$ne": [
+                    {
+                      "$toLower": "$product.category"
+                    },
+                    {
+                      "$toLower": "$s.product.category"
+                    }
+                  ]
+                },
+                {
+                  "$ne": [
+                    {
+                      "$toLower": "$inventory.status"
+                    },
+                    {
+                      "$toLower": "$s.inventory.status"
+                    }
+                  ]
+                },
+                {
+                  "$ne": [
+                    {
+                      "$dateToString": {
+                        "date": "$snapshotDate",
+                        "format": "%Y-%m-%d",
+                        "timezone": "UTC"
+                      }
+                    },
+                    {
+                      "$replaceAll": {
+                        "input": "$s.snapshotDate",
+                        "find": "/",
+                        "replacement": "-"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$ne": [
+                    {
+                      "$dateToString": {
+                        "date": "$inventory.receivedDate",
+                        "format": "%Y-%m-%d",
+                        "timezone": "UTC"
+                      }
+                    },
+                    {
+                      "$replaceAll": {
+                        "input": "$s.inventory.receivedDate",
+                        "find": "/",
+                        "replacement": "-"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$ne": [
+                    {
+                      "$dateToString": {
+                        "date": "$inventory.expiryDate",
+                        "format": "%Y-%m-%d",
+                        "timezone": "UTC"
+                      }
+                    },
+                    {
+                      "$replaceAll": {
+                        "input": "$s.inventory.expiryDate",
+                        "find": "/",
+                        "replacement": "-"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  }
+]

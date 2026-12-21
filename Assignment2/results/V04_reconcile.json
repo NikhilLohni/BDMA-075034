@@ -1,0 +1,13 @@
+{
+  "documents": [
+    {
+      "_id": null,
+      "cleanRows": 10324,
+      "noSingleRaw": 0,
+      "valueMismatch": 0,
+      "quantityMismatch": 0
+    }
+  ],
+  "count": 1,
+  "appliedLimits": []
+}

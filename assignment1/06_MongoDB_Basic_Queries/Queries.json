@@ -1,0 +1,217 @@
+[
+  {
+    "$facet": {
+      "Q01_total": [
+        {
+          "$group": {
+            "_id": null,
+            "batches": {
+              "$sum": 1
+            },
+            "packs": {
+              "$sum": "$inventory.quantity"
+            },
+            "grossStockValue": {
+              "$sum": "$inventory.stockValue"
+            }
+          }
+        }
+      ],
+      "Q02_status": [
+        {
+          "$group": {
+            "_id": "$inventory.status",
+            "batches": {
+              "$sum": 1
+            },
+            "packs": {
+              "$sum": "$inventory.quantity"
+            },
+            "grossStockValue": {
+              "$sum": "$inventory.stockValue"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "batches": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "Q03_category": [
+        {
+          "$group": {
+            "_id": "$product.category",
+            "batches": {
+              "$sum": 1
+            },
+            "packs": {
+              "$sum": "$inventory.quantity"
+            },
+            "grossStockValue": {
+              "$sum": "$inventory.stockValue"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "batches": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "Q04_warehouse": [
+        {
+          "$group": {
+            "_id": "$inventory.warehouse",
+            "batches": {
+              "$sum": 1
+            },
+            "packs": {
+              "$sum": "$inventory.quantity"
+            },
+            "grossStockValue": {
+              "$sum": "$inventory.stockValue"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "batches": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "Q05_expiryBands": [
+        {
+          "$group": {
+            "_id": "$inventory.expiryBand",
+            "batches": {
+              "$sum": 1
+            },
+            "packs": {
+              "$sum": "$inventory.quantity"
+            },
+            "grossStockValue": {
+              "$sum": "$inventory.stockValue"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "batches": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "Q06_nearExpiryStock": [
+        {
+          "$match": {
+            "inventory.expiryBand": "0-30 days",
+            "inventory.quantity": {
+              "$gt": 0
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": null,
+            "batches": {
+              "$sum": 1
+            },
+            "packs": {
+              "$sum": "$inventory.quantity"
+            },
+            "grossStockValue": {
+              "$sum": "$inventory.stockValue"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "batches": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "Q07_expiredStock": [
+        {
+          "$match": {
+            "inventory.status": "Expired",
+            "inventory.quantity": {
+              "$gt": 0
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": null,
+            "batches": {
+              "$sum": 1
+            },
+            "packs": {
+              "$sum": "$inventory.quantity"
+            },
+            "grossStockValue": {
+              "$sum": "$inventory.stockValue"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "batches": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "Q08_earliestNonexpired": [
+        {
+          "$match": {
+            "inventory.status": "Available"
+          }
+        },
+        {
+          "$sort": {
+            "inventory.expiryDate": 1,
+            "batchId": 1
+          }
+        },
+        {
+          "$limit": 5
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "batchId": 1,
+            "product.sku": 1,
+            "inventory.quantity": 1,
+            "inventory.daysToExpiry": 1
+          }
+        }
+      ],
+      "Q09_supplier": [
+        {
+          "$group": {
+            "_id": "$supplier.supplierId",
+            "batches": {
+              "$sum": 1
+            },
+            "packs": {
+              "$sum": "$inventory.quantity"
+            },
+            "grossStockValue": {
+              "$sum": "$inventory.stockValue"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "batches": -1,
+            "_id": 1
+          }
+        }
+      ]
+    }
+  }
+]
